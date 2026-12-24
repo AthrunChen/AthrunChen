@@ -6,7 +6,7 @@ All tools below are **MIT-licensed** and run directly on **Node.js 18+/20+ with 
 
 ---
 
-## Featured Open-Source Tools (11 MIT Repos)
+## Featured Open-Source Tools (12 MIT Repos)
 
 ### Coding-Agent Diagnostics & Cost Control
 
@@ -21,6 +21,7 @@ All tools below are **MIT-licensed** and run directly on **Node.js 18+/20+ with 
 
 | Repository | What It Solves | Zero-Install Quick Start |
 | --- | --- | --- |
+| **[multi-agent-gateway-starter](https://github.com/AthrunChen/multi-agent-gateway-starter)** | Polyglot Python/TS starter & CLI for OpenAI Agents SDK, LangGraph, Pydantic AI, Vercel AI SDK & Anthropic SDK with tiered failover | `npx -y github:AthrunChen/multi-agent-gateway-starter demo` |
 | **[llm-gateway-smoke](https://github.com/AthrunChen/llm-gateway-smoke)** | 7-lane OpenAI/Responses/Anthropic/Images conformance, SSE TTFT & failover verifier with JUnit XML CI reports | `npx -y github:AthrunChen/llm-gateway-smoke demo` |
 | **[agent-eval-matrix](https://github.com/AthrunChen/agent-eval-matrix)** | Multi-model eval harness with 4 deterministic graders (`jsonSchema`, `toolCall`, regex, latency) & best-value routing | `npx -y github:AthrunChen/agent-eval-matrix demo` |
 | **[ainestra-cli](https://github.com/AthrunChen/ainestra-cli)** | Non-destructive one-command CLI configurator for Codex, Claude Code & Gemini CLI with `.bak` safety | `npx -y github:AthrunChen/ainestra-cli --help` |
