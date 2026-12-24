@@ -6,7 +6,7 @@ All tools below are **MIT-licensed** and run directly on **Node.js 18+/20+ with 
 
 ---
 
-## Featured Open-Source Tools (10 MIT Repos)
+## Featured Open-Source Tools (11 MIT Repos)
 
 ### Coding-Agent Diagnostics & Cost Control
 
@@ -31,6 +31,7 @@ All tools below are **MIT-licensed** and run directly on **Node.js 18+/20+ with 
 | --- | --- | --- |
 | **[ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp)** | Zero-dep stdio MCP server for unified video, Suno music/stems, 3D GLB/retopology & 4K/8K image generation | `npx -y github:AthrunChen/ainestra-multimodal-mcp` |
 | **[hyperframes-ai-assets](https://github.com/AthrunChen/hyperframes-ai-assets)** | Declarative HTML/manifest AI visual asset generator, SHA-256 lockfile cache, MCP server & Agent Skill for HyperFrames | `npx -y github:AthrunChen/hyperframes-ai-assets --help` |
+| **[toonflow-media-bridge](https://github.com/AthrunChen/toonflow-media-bridge)** | Unified Text/Image/Video bridge & MCP server for Toonflow short-drama workflows with character locking & idempotent rendering | `npx -y github:AthrunChen/toonflow-media-bridge demo` |
 | **[storyboard-asset-kit](https://github.com/AthrunChen/storyboard-asset-kit)** | AI video storyboard scaffolder, validator & prompt exporter for HyperFrames, OpenMotion & Toonflow | `npx -y github:AthrunChen/storyboard-asset-kit --help` |
 
 ---
