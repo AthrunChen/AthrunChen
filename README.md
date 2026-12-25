@@ -29,7 +29,7 @@ All projects below are **MIT / Apache-2.0 licensed** and work without npm login 
 | --- | :---: | --- |
 | **[comfyui-ainestra-nodes](https://github.com/AthrunChen/comfyui-ainestra-nodes)** | **ComfyUI** | 5 zero-extra-dependency custom nodes (Prompt Enhancer, Image `IMAGE` tensor, Video Estimate, Async Video Poll, Public Catalog) + 3 drag-and-drop workflows |
 | **[n8n-nodes-ainestra](https://github.com/AthrunChen/n8n-nodes-ainestra)** | **n8n** | Community node & credential definitions + 5 zero-install workflow JSON templates (Chat failover, batch covers, async video poll, daily pricing digest, 3-model arena) |
-| **[dify-plugin-ainestra](https://github.com/AthrunChen/dify-plugin-ainestra)** | **Dify** | Official-schema Dify Model Provider Plugin (Apache-2.0) with 8 predefined flagship models (Claude, GPT, DeepSeek, GLM, Kimi), SSE streaming & 30-second UI setup guide |
+| **[dify-plugin-ainestra](https://github.com/AthrunChen/dify-plugin-ainestra)** | **Dify** | **Merged into [Official Dify Marketplace](https://github.com/langgenius/dify-plugins/pull/4512)** (`v1.1.0`, Apache-2.0): multi-group `route_slug/model` routing, `Retry-After` retries, `fallback_model` failover & 8 predefined flagship models |
 
 ---
 
@@ -57,7 +57,7 @@ All projects below are **MIT / Apache-2.0 licensed** and work without npm login 
 
 | Repository | What It Solves | Zero-Install Quick Start |
 | --- | --- | --- |
-| **[ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp)** | Zero-dep stdio MCP server (indexed on TensorBlock MCP Index) for unified video, music, 3D & image generation | `npx -y github:AthrunChen/ainestra-multimodal-mcp` |
+| **[ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp)** | Zero-dep stdio MCP server (`v1.2.0`, 10 MCP `2025-03-26` annotated tools; live on [Glama](https://glama.ai/mcp/servers/AthrunChen/ainestra-multimodal-mcp) & TensorBlock MCP Index) for video, music, 3D, image & public pricing | `npx -y github:AthrunChen/ainestra-multimodal-mcp` |
 | **[hyperframes-ai-assets](https://github.com/AthrunChen/hyperframes-ai-assets)** | Declarative HTML/manifest AI visual asset generator, SHA-256 lockfile cache, MCP server & Agent Skill for HyperFrames | `npx -y github:AthrunChen/hyperframes-ai-assets --help` |
 | **[toonflow-media-bridge](https://github.com/AthrunChen/toonflow-media-bridge)** | Unified Text/Image/Video bridge & MCP server for Toonflow short-drama workflows with character locking & idempotent rendering | `npx -y github:AthrunChen/toonflow-media-bridge demo` |
 | **[storyboard-asset-kit](https://github.com/AthrunChen/storyboard-asset-kit)** | AI video storyboard scaffolder, validator & prompt exporter for HyperFrames, OpenMotion & Toonflow | `npx -y github:AthrunChen/storyboard-asset-kit --help` |
@@ -66,7 +66,8 @@ All projects below are **MIT / Apache-2.0 licensed** and work without npm login 
 
 ## Upstream Ecosystem Contributions
 
-Contributing provider integrations, official docs, workflow templates, and custom-node listings across **TensorBlock Awesome MCP Servers** (merged!), **LangChain Docs**, **Promptfoo**, **ComfyUI-Manager**, **Awesome n8n Templates**, **models.dev**, **Cline**, **LiteLLM**, **LobeHub**, **Cherry Studio**, **DeepChat**, **Vercel AI SDK**, **Bifrost**, **LibreChat**, **Claude Code Router**, **9router**, and **GoModel**.
+- **Merged & Live**: **[Official Dify Plugin Marketplace](https://github.com/langgenius/dify-plugins/pull/4512)** (`athrunchen/ainestra`), **[DeepChat](https://github.com/ThinkInAIXYZ/deepchat/pull/2793)** (native built-in provider), **[TensorBlock Awesome MCP Servers](https://github.com/TensorBlock/awesome-mcp-servers/pull/12232)**, and **[Glama MCP Directory](https://glama.ai/mcp/servers/AthrunChen/ainestra-multimodal-mcp)**.
+- **Active Open PRs**: **Awesome MCP Servers** (`punkpeye` & `Awesome-MCP-ZH`), **LangChain Docs**, **Promptfoo**, **ComfyUI-Manager**, **Awesome n8n Templates**, **models.dev**, **Cline**, **LiteLLM**, **LobeHub**, **Cherry Studio**, **Vercel AI SDK**, **Bifrost**, **LibreChat**, **Claude Code Router**, **9router**, and **GoModel**.
 
 - Platform & Models: [ainestracloud.com](https://ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-en)
 - API Documentation: [docs.ainestracloud.com](https://docs.ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-en)

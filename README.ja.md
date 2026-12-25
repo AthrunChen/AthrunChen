@@ -29,7 +29,7 @@
 | --- | :---: | --- |
 | **[comfyui-ainestra-nodes](https://github.com/AthrunChen/comfyui-ainestra-nodes)** | **ComfyUI** | 追加依存なしのカスタムノード 5 種（プロンプト強化、画像 `IMAGE` テンソル生成、動画コスト見積り、非同期動画生成、公開モデル一覧）＋即利用可能なワークフロー JSON 3 種 |
 | **[n8n-nodes-ainestra](https://github.com/AthrunChen/n8n-nodes-ainestra)** | **n8n** | コミュニティノード定義＋インポート即実行できるワークフロー JSON 5 種（自動フェイルオーバー、ブログカバー一括生成、動画見積り＆ポーリング、日次料金レポート、3モデル並列比較） |
-| **[dify-plugin-ainestra](https://github.com/AthrunChen/dify-plugin-ainestra)** | **Dify** | 公式スキーマ準拠 Dify モデルプロバイダプラグイン（Apache-2.0）、主要 8 モデル（Claude / GPT / DeepSeek / GLM / Kimi）事前定義＋SSE ストリーミング対応 |
+| **[dify-plugin-ainestra](https://github.com/AthrunChen/dify-plugin-ainestra)** | **Dify** | **[Dify 公式プラグインマーケットプレイスへマージ済](https://github.com/langgenius/dify-plugins/pull/4512)**（`v1.1.0`、Apache-2.0）：`route_slug/model` ルーティング、`Retry-After` リトライ、`fallback_model` 自動切替＋主要 8 モデル対応 |
 
 ---
 
@@ -57,7 +57,7 @@
 
 | リポジトリ | 解決する課題 | ワンライナー実行 |
 | --- | --- | --- |
-| **[ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp)** | 動画・音楽・3D・画像を統合呼び出しできるゼロ依存 stdio MCP（TensorBlock MCP Index 掲載済） | `npx -y github:AthrunChen/ainestra-multimodal-mcp` |
+| **[ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp)** | 動画・音楽・3D・画像・公開価格検索に対応したゼロ依存 stdio MCP（`v1.2.0`、MCP `2025-03-26` アノテーション付 10 ツール；[Glama](https://glama.ai/mcp/servers/AthrunChen/ainestra-multimodal-mcp) & TensorBlock 掲載済） | `npx -y github:AthrunChen/ainestra-multimodal-mcp` |
 | **[hyperframes-ai-assets](https://github.com/AthrunChen/hyperframes-ai-assets)** | HyperFrames 向けの宣言的 AI 素材生成、SHA-256 キャッシュ、MCP & Agent Skill | `npx -y github:AthrunChen/hyperframes-ai-assets --help` |
 | **[toonflow-media-bridge](https://github.com/AthrunChen/toonflow-media-bridge)** | AI ショートドラマ向けキャラクター一貫性維持＆冪等レンダリング MCP ブリッジ | `npx -y github:AthrunChen/toonflow-media-bridge demo` |
 | **[storyboard-asset-kit](https://github.com/AthrunChen/storyboard-asset-kit)** | HyperFrames / OpenMotion / Toonflow 向け AI 絵コンテ生成・検証 CLI | `npx -y github:AthrunChen/storyboard-asset-kit --help` |
@@ -66,7 +66,8 @@
 
 ## アップストリーム OSS への貢献
 
-**TensorBlock Awesome MCP Servers**（マージ済）、**LangChain Docs**、**Promptfoo**、**ComfyUI-Manager**、**Awesome n8n Templates**、**models.dev**、**Cline**、**LiteLLM**、**LobeHub**、**Cherry Studio**、**DeepChat**、**Vercel AI SDK**、**Bifrost**、**LibreChat**、**Claude Code Router**、**9router**、**GoModel** などの主要 OSS へプロバイダ統合・公式ドキュメント・テンプレートを提供しています。
+- **マージ・公開済**：**[Dify 公式プラグインマーケットプレイス](https://github.com/langgenius/dify-plugins/pull/4512)**、**[DeepChat](https://github.com/ThinkInAIXYZ/deepchat/pull/2793)**（ネイティブ組み込みプロバイダ）、**[TensorBlock Awesome MCP Servers](https://github.com/TensorBlock/awesome-mcp-servers/pull/12232)**、**[Glama MCP ディレクトリ](https://glama.ai/mcp/servers/AthrunChen/ainestra-multimodal-mcp)**。
+- **レビュー中 PR**：**Awesome MCP Servers**（`punkpeye` / `Awesome-MCP-ZH`）、**LangChain Docs**、**Promptfoo**、**ComfyUI-Manager**、**Awesome n8n Templates**、**models.dev**、**Cline**、**LiteLLM**、**LobeHub**、**Cherry Studio**、**Vercel AI SDK**、**Bifrost**、**LibreChat**、**Claude Code Router**、**9router**、**GoModel**。
 
 - プラットフォーム & モデル一覧：[ainestracloud.com](https://ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja)
 - API ドキュメント：[docs.ainestracloud.com](https://docs.ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja)
