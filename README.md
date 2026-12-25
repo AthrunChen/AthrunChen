@@ -1,12 +1,30 @@
 # Hi, I'm AthrunChen 👋
 
-Building **zero-dependency open-source developer tools, MCP servers, and AI gateway utilities** for modern coding agents (**Claude Code**, **Codex CLI**, **Cline**, **Cursor**, **OpenCode**, **LibreChat**) and multimodal video workflows.
+Building **zero-dependency open-source developer tools, ecosystem plugins (ComfyUI / n8n / MCP), and live AI API playbooks** for modern coding agents (**Claude Code**, **Codex CLI**, **Cline**, **Cursor**, **OpenCode**, **DeepChat**, **LibreChat**) and multimodal creative workflows.
 
-All tools below are **MIT-licensed** and run directly on **Node.js 18+/20+ with zero `npm install`** via `npx -y github:AthrunChen/<repo>` — compatible with any OpenAI/Anthropic-compatible gateway and preconfigured for [Ainestra Cloud](https://ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile) ([Docs](https://docs.ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile) · [Live 7-Day Status](https://ainestracloud.com/status/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile)).
+All projects below are **MIT-licensed** and work without npm login via `npx -y github:AthrunChen/<repo>`, `git clone`, or live `github.io` mirrors — compatible with OpenAI/Anthropic-compatible gateways and preconfigured for [Ainestra Cloud](https://ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile) ([Docs](https://docs.ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile) · [Live 7-Day Status](https://ainestracloud.com/status/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile)).
 
 ---
 
-## Featured Open-Source Tools (12 MIT Repos)
+## Live Flagship Handbooks (`github.io` Mirrors)
+
+| Handbook & Live Mirror | Focus | Highlights |
+| --- | --- | --- |
+| **[ai-api-pricing-and-coding-agent-handbook](https://github.com/AthrunChen/ai-api-pricing-and-coding-agent-handbook)** ([Live Site](https://athrunchen.github.io/ai-api-pricing-and-coding-agent-handbook/)) | Live LLM Pricing & Coding Agent Troubleshooting | Daily-synced public token/cache pricing, interactive monthly cost calculator, EN+ZH guides for Claude Code, Codex, Cline, DeepChat & MCP |
+| **[multimodal-ai-workflow-playbook](https://github.com/AthrunChen/multimodal-ai-workflow-playbook)** ([Live Site](https://athrunchen.github.io/multimodal-ai-workflow-playbook/)) | Image · Async Video · Music · 3D Pipelines | Pre-flight `/v1/videos/estimate`, capped exponential backoff polling, platform aspect-ratio cheat sheet & ComfyUI/MCP integration |
+
+---
+
+## Ecosystem Plugin & Workflow Template Packs
+
+| Repository | Ecosystem | What's Included |
+| --- | :---: | --- |
+| **[comfyui-ainestra-nodes](https://github.com/AthrunChen/comfyui-ainestra-nodes)** | **ComfyUI** | 5 zero-extra-dependency custom nodes (Prompt Enhancer, Image `IMAGE` tensor, Video Estimate, Async Video Poll, Public Catalog) + 3 drag-and-drop workflows |
+| **[n8n-nodes-ainestra](https://github.com/AthrunChen/n8n-nodes-ainestra)** | **n8n** | Community node & credential definitions + 5 zero-install workflow JSON templates (Chat failover, batch covers, async video poll, daily pricing digest, 3-model arena) |
+
+---
+
+## Featured Open-Source Tools (12 MIT CLI & MCP Repos)
 
 ### Coding-Agent Diagnostics & Cost Control
 
@@ -30,7 +48,7 @@ All tools below are **MIT-licensed** and run directly on **Node.js 18+/20+ with 
 
 | Repository | What It Solves | Zero-Install Quick Start |
 | --- | --- | --- |
-| **[ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp)** | Zero-dep stdio MCP server for unified video, Suno music/stems, 3D GLB/retopology & 4K/8K image generation | `npx -y github:AthrunChen/ainestra-multimodal-mcp` |
+| **[ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp)** | Zero-dep stdio MCP server (indexed on TensorBlock MCP Index) for unified video, music, 3D & image generation | `npx -y github:AthrunChen/ainestra-multimodal-mcp` |
 | **[hyperframes-ai-assets](https://github.com/AthrunChen/hyperframes-ai-assets)** | Declarative HTML/manifest AI visual asset generator, SHA-256 lockfile cache, MCP server & Agent Skill for HyperFrames | `npx -y github:AthrunChen/hyperframes-ai-assets --help` |
 | **[toonflow-media-bridge](https://github.com/AthrunChen/toonflow-media-bridge)** | Unified Text/Image/Video bridge & MCP server for Toonflow short-drama workflows with character locking & idempotent rendering | `npx -y github:AthrunChen/toonflow-media-bridge demo` |
 | **[storyboard-asset-kit](https://github.com/AthrunChen/storyboard-asset-kit)** | AI video storyboard scaffolder, validator & prompt exporter for HyperFrames, OpenMotion & Toonflow | `npx -y github:AthrunChen/storyboard-asset-kit --help` |
@@ -39,7 +57,7 @@ All tools below are **MIT-licensed** and run directly on **Node.js 18+/20+ with 
 
 ## Upstream Ecosystem Contributions
 
-Working on native OpenAI/Anthropic-compatible provider support, docs, and conformance tooling across major open-source AI ecosystems including **models.dev**, **Cline**, **LiteLLM**, **LobeHub**, **Cherry Studio**, **DeepChat**, **Vercel AI SDK**, **Bifrost**, **LibreChat**, **Claude Code Router**, **9router**, and **GoModel**.
+Contributing provider integrations, official docs, and custom-node listings across **LangChain Docs**, **Promptfoo**, **ComfyUI-Manager**, **TensorBlock Awesome MCP Servers** (merged!), **models.dev**, **Cline**, **LiteLLM**, **LobeHub**, **Cherry Studio**, **DeepChat**, **Vercel AI SDK**, **Bifrost**, **LibreChat**, **Claude Code Router**, **9router**, and **GoModel**.
 
 - Platform & Models: [ainestracloud.com](https://ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile)
 - API Documentation: [docs.ainestracloud.com](https://docs.ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile)
