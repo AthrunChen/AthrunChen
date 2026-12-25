@@ -58,7 +58,7 @@
 
 | 저장소 | 해결하는 문제 | 한 줄 실행 |
 | --- | --- | --- |
-| **[ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp)** | 비디오·음악·3D·이미지·공개 가격 조회 무의존성 stdio MCP 서버(`v1.2.0`, MCP `2025-03-26` 어노테이션 10개 도구; **[Glama A 등급](https://glama.ai/mcp/servers/AthrunChen/ainestra-multimodal-mcp)** & TensorBlock 등재 완료) | `npx -y github:AthrunChen/ainestra-multimodal-mcp` |
+| **[ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp)** | 비디오·음악·3D·이미지·공개 가격 조회 무의존성 stdio MCP(`v1.3.0`, **[공식 MCP Registry 등재](https://registry.modelcontextprotocol.io/v0.1/servers?search=AthrunChen)**, **[Glama A 등급](https://glama.ai/mcp/servers/AthrunChen/ainestra-multimodal-mcp)**, `.mcpb` 번들 포함) | `npx -y github:AthrunChen/ainestra-multimodal-mcp` |
 | **[hyperframes-ai-assets](https://github.com/AthrunChen/hyperframes-ai-assets)** | HyperFrames용 선언적 AI 에셋 생성, SHA-256 락파일 캐시, MCP & Agent Skill | `npx -y github:AthrunChen/hyperframes-ai-assets --help` |
 | **[toonflow-media-bridge](https://github.com/AthrunChen/toonflow-media-bridge)** | AI 숏폼 드라마용 캐릭터 일관성 유지 및 멱등 렌더링 멀티모달 브리지 MCP | `npx -y github:AthrunChen/toonflow-media-bridge demo` |
 | **[storyboard-asset-kit](https://github.com/AthrunChen/storyboard-asset-kit)** | HyperFrames, OpenMotion, Toonflow용 AI 스토리보드 생성·검증 CLI | `npx -y github:AthrunChen/storyboard-asset-kit --help` |
@@ -67,7 +67,7 @@
 
 ## 업스트림 오픈소스 생태계 기여
 
-- **병합 및 공개 완료**: **[Dify 공식 플러그인 마켓플레이스](https://github.com/langgenius/dify-plugins/pull/4512)**, **[DeepChat](https://github.com/ThinkInAIXYZ/deepchat/pull/2793)** (네이티브 기본 프로바이더), **[TensorBlock Awesome MCP Servers](https://github.com/TensorBlock/awesome-mcp-servers/pull/12232)**, **[Glama MCP 디렉터리](https://glama.ai/mcp/servers/AthrunChen/ainestra-multimodal-mcp)**.
+- **병합 및 공개 완료**: **[공식 글로벌 MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=AthrunChen)** (**활성 MCP 서버 5종** + SHA-256 검증 `.mcpb` 번들), **[Dify 공식 플러그인 마켓플레이스](https://marketplace.dify.ai/plugins/athrunchen/ainestra)**, **[DeepChat](https://github.com/ThinkInAIXYZ/deepchat/pull/2793)** (네이티브 기본 프로바이더), **[TensorBlock Awesome MCP Servers](https://github.com/TensorBlock/awesome-mcp-servers/pull/12232)**, **[Glama MCP 디렉터리(A 등급)](https://glama.ai/mcp/servers/AthrunChen/ainestra-multimodal-mcp)**.
 - **진행 중 PR**: **Awesome MCP Servers**(`punkpeye` / `Awesome-MCP-ZH`), **LangChain Docs**, **Promptfoo**, **ComfyUI-Manager**, **Awesome n8n Templates**, **models.dev**, **Cline**, **LiteLLM**, **LobeHub**, **Cherry Studio**, **Vercel AI SDK**, **Bifrost**, **LibreChat**, **Claude Code Router**, **9router**, **GoModel**.
 
 - 플랫폼 & 모델 목록: [ainestracloud.com](https://ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ko)

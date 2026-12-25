@@ -58,7 +58,7 @@ All projects below are **MIT / Apache-2.0 licensed** and work without npm login 
 
 | Repository | What It Solves | Zero-Install Quick Start |
 | --- | --- | --- |
-| **[ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp)** | Zero-dep stdio MCP server (`v1.2.0`, 10 MCP `2025-03-26` annotated tools; **[Glama Rated A](https://glama.ai/mcp/servers/AthrunChen/ainestra-multimodal-mcp)** & TensorBlock MCP Index) for video, music, 3D, image & public pricing | `npx -y github:AthrunChen/ainestra-multimodal-mcp` |
+| **[ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp)** | Zero-dep stdio MCP server (`v1.3.0`, 10 MCP `2025-03-26` annotated tools; **[Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=AthrunChen)**, **[Glama Rated A](https://glama.ai/mcp/servers/AthrunChen/ainestra-multimodal-mcp)** & TensorBlock) + `.mcpb` bundle | `npx -y github:AthrunChen/ainestra-multimodal-mcp` |
 | **[hyperframes-ai-assets](https://github.com/AthrunChen/hyperframes-ai-assets)** | Declarative HTML/manifest AI visual asset generator, SHA-256 lockfile cache, MCP server & Agent Skill for HyperFrames | `npx -y github:AthrunChen/hyperframes-ai-assets --help` |
 | **[toonflow-media-bridge](https://github.com/AthrunChen/toonflow-media-bridge)** | Unified Text/Image/Video bridge & MCP server for Toonflow short-drama workflows with character locking & idempotent rendering | `npx -y github:AthrunChen/toonflow-media-bridge demo` |
 | **[storyboard-asset-kit](https://github.com/AthrunChen/storyboard-asset-kit)** | AI video storyboard scaffolder, validator & prompt exporter for HyperFrames, OpenMotion & Toonflow | `npx -y github:AthrunChen/storyboard-asset-kit --help` |
@@ -67,7 +67,7 @@ All projects below are **MIT / Apache-2.0 licensed** and work without npm login 
 
 ## Upstream Ecosystem Contributions
 
-- **Merged & Live**: **[Official Dify Plugin Marketplace](https://github.com/langgenius/dify-plugins/pull/4512)** (`athrunchen/ainestra`), **[DeepChat](https://github.com/ThinkInAIXYZ/deepchat/pull/2793)** (native built-in provider), **[TensorBlock Awesome MCP Servers](https://github.com/TensorBlock/awesome-mcp-servers/pull/12232)**, and **[Glama MCP Directory](https://glama.ai/mcp/servers/AthrunChen/ainestra-multimodal-mcp)**.
+- **Merged & Live**: **[Official Global MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=AthrunChen)** (**5 live active servers** with SHA-256 `.mcpb` bundles: `ainestra-multimodal-mcp`, `prompt-cache-radar`, `mcp-tool-token-budget`, `hyperframes-ai-assets`, `toonflow-media-bridge`), **[Official Dify Plugin Marketplace](https://marketplace.dify.ai/plugins/athrunchen/ainestra)** (`athrunchen/ainestra`), **[DeepChat](https://github.com/ThinkInAIXYZ/deepchat/pull/2793)** (native built-in provider), **[TensorBlock Awesome MCP Servers](https://github.com/TensorBlock/awesome-mcp-servers/pull/12232)**, and **[Glama MCP Directory (Rated A)](https://glama.ai/mcp/servers/AthrunChen/ainestra-multimodal-mcp)**.
 - **Active Open PRs**: **Awesome MCP Servers** (`punkpeye` & `Awesome-MCP-ZH`), **LangChain Docs**, **Promptfoo**, **ComfyUI-Manager**, **Awesome n8n Templates**, **models.dev**, **Cline**, **LiteLLM**, **LobeHub**, **Cherry Studio**, **Vercel AI SDK**, **Bifrost**, **LibreChat**, **Claude Code Router**, **9router**, and **GoModel**.
 
 - Platform & Models: [ainestracloud.com](https://ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-en)
