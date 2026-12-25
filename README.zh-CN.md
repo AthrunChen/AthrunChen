@@ -29,7 +29,7 @@
 | --- | :---: | --- |
 | **[comfyui-ainestra-nodes](https://github.com/AthrunChen/comfyui-ainestra-nodes)** | **ComfyUI** | 零额外依赖 5 款自定义节点（提示词扩写、生图 `IMAGE` 张量、视频成本预估、异步视频轮询、免 Key 公开目录）+ 3 套可拖入工作流 JSON |
 | **[n8n-nodes-ainestra](https://github.com/AthrunChen/n8n-nodes-ainestra)** | **n8n** | 社区节点与凭据定义 + 5 套免安装即用工作流 JSON 模板（多模型主备容错、批量文章配图、视频估价轮询、每日报价摘要、三模型评测） |
-| **[dify-plugin-ainestra](https://github.com/AthrunChen/dify-plugin-ainestra)** | **Dify (LLM)** | **已上架 [Dify 官方插件市场](https://marketplace.dify.ai/plugins/athrunchen/ainestra)**（`v1.1.0`，Apache-2.0）：支持多分组 `route_slug/model` 路由、`Retry-After` 自动重试、`fallback_model` 容灾切换与 8 款预置旗舰模型 |
+| **[dify-plugin-ainestra](https://github.com/AthrunChen/dify-plugin-ainestra)** | **Dify (LLM)** | **已上架 [Dify 官方插件市场](https://marketplace.dify.ai/plugins/athrunchen/ainestra)**（`v1.2.0`，Apache-2.0）：预置 **20 款前沿热门模型**（Claude 5.6、GPT-6.3/6.2、Gemini 4/3.8、DeepSeek V4.1、GLM 5.3、Kimi K3、Qwen 3.8 Max、MiniMax M3）与多分组路由/容灾 |
 | **[dify-plugin-ainestra-multimodal](https://github.com/AthrunChen/dify-plugin-ainestra-multimodal)** | **Dify (多模态)** | 配套多模态工作流工具包（`v1.0.0`，Apache-2.0；[官方市场 PR #4518](https://github.com/langgenius/dify-plugins/pull/4518)）：内置视频+估价、1K-8K 生图、Suno 音乐、3D 网格与状态轮询 6 个节点 |
 
 ---

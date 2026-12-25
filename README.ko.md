@@ -29,7 +29,7 @@
 | --- | :---: | --- |
 | **[comfyui-ainestra-nodes](https://github.com/AthrunChen/comfyui-ainestra-nodes)** | **ComfyUI** | 추가 패키지 설치 없는 커스텀 노드 5종(프롬프트 고도화, 이미지 `IMAGE` 텐서 생성, 비디오 견적, 비동기 비디오 생성, 공개 모델 카탈로그) + 즉시 실행 워크플로 JSON 3종 |
 | **[n8n-nodes-ainestra](https://github.com/AthrunChen/n8n-nodes-ainestra)** | **n8n** | 커뮤니티 노드 정의 + 바로 가져오기 가능한 n8n 워크플로 JSON 5종(자동 페일오버 채팅, 블로그 커버 배치 생성, 비디오 견적·폴링, 일간 가격 리포트, 3모델 병렬 평가) |
-| **[dify-plugin-ainestra](https://github.com/AthrunChen/dify-plugin-ainestra)** | **Dify (LLM)** | **[Dify 공식 마켓플레이스 출시 완료](https://marketplace.dify.ai/plugins/athrunchen/ainestra)** (`v1.1.0`, Apache-2.0): 멀티 그룹 `route_slug/model` 라우팅, `Retry-After` 재시도, `fallback_model` 페일오버 및 플래그십 8개 모델 지원 |
+| **[dify-plugin-ainestra](https://github.com/AthrunChen/dify-plugin-ainestra)** | **Dify (LLM)** | **[Dify 공식 마켓플레이스 출시 완료](https://marketplace.dify.ai/plugins/athrunchen/ainestra)** (`v1.2.0`, Apache-2.0): **최신 프론티어 20개 모델**(Claude 5.6, GPT-6.3/6.2, Gemini 4/3.8, DeepSeek V4.1, GLM 5.3, Kimi K3, Qwen 3.8 Max, MiniMax M3) 및 페일오버 지원 |
 | **[dify-plugin-ainestra-multimodal](https://github.com/AthrunChen/dify-plugin-ainestra-multimodal)** | **Dify (Tools)** | 멀티모달 워크플로 도구 팩(`v1.0.0`, Apache-2.0; [Marketplace PR #4518](https://github.com/langgenius/dify-plugins/pull/4518)): 비디오+비용견적·이미지·Suno 음악·3D·상태 폴링 6개 도구 |
 
 ---

@@ -29,7 +29,7 @@
 | --- | :---: | --- |
 | **[comfyui-ainestra-nodes](https://github.com/AthrunChen/comfyui-ainestra-nodes)** | **ComfyUI** | 追加依存なしのカスタムノード 5 種（プロンプト強化、画像 `IMAGE` テンソル生成、動画コスト見積り、非同期動画生成、公開モデル一覧）＋即利用可能なワークフロー JSON 3 種 |
 | **[n8n-nodes-ainestra](https://github.com/AthrunChen/n8n-nodes-ainestra)** | **n8n** | コミュニティノード定義＋インポート即実行できるワークフロー JSON 5 種（自動フェイルオーバー、ブログカバー一括生成、動画見積り＆ポーリング、日次料金レポート、3モデル並列比較） |
-| **[dify-plugin-ainestra](https://github.com/AthrunChen/dify-plugin-ainestra)** | **Dify (LLM)** | **[Dify 公式マーケットプレイス公開中](https://marketplace.dify.ai/plugins/athrunchen/ainestra)**（`v1.1.0`、Apache-2.0）：`route_slug/model` ルーティング、`Retry-After` リトライ、`fallback_model` 自動切替＋主要 8 モデル対応 |
+| **[dify-plugin-ainestra](https://github.com/AthrunChen/dify-plugin-ainestra)** | **Dify (LLM)** | **[Dify 公式マーケットプレイス公開中](https://marketplace.dify.ai/plugins/athrunchen/ainestra)**（`v1.2.0`、Apache-2.0）：**最先端 20 モデル**（Claude 5.6 / GPT-6.3・6.2 / Gemini 4・3.8 / DeepSeek V4.1 / GLM 5.3 / Kimi K3 / Qwen 3.8 Max / MiniMax M3）＋フェイルオーバー対応 |
 | **[dify-plugin-ainestra-multimodal](https://github.com/AthrunChen/dify-plugin-ainestra-multimodal)** | **Dify (Tools)** | マルチモーダルワークフローツール集（`v1.0.0`、Apache-2.0；[Marketplace PR #4518](https://github.com/langgenius/dify-plugins/pull/4518)）：動画＋見積り・画像・Suno 音楽・3D・ポーリングの 6 ツール |
 
 ---

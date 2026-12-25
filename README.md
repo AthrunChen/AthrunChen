@@ -29,7 +29,7 @@ All projects below are **MIT / Apache-2.0 licensed** and work without npm login 
 | --- | :---: | --- |
 | **[comfyui-ainestra-nodes](https://github.com/AthrunChen/comfyui-ainestra-nodes)** | **ComfyUI** | 5 zero-extra-dependency custom nodes (Prompt Enhancer, Image `IMAGE` tensor, Video Estimate, Async Video Poll, Public Catalog) + 3 drag-and-drop workflows |
 | **[n8n-nodes-ainestra](https://github.com/AthrunChen/n8n-nodes-ainestra)** | **n8n** | Community node & credential definitions + 5 zero-install workflow JSON templates (Chat failover, batch covers, async video poll, daily pricing digest, 3-model arena) |
-| **[dify-plugin-ainestra](https://github.com/AthrunChen/dify-plugin-ainestra)** | **Dify (LLM)** | **Live on [Official Dify Marketplace](https://marketplace.dify.ai/plugins/athrunchen/ainestra)** (`v1.1.0`, Apache-2.0): multi-group `route_slug/model` routing, `Retry-After` retries, `fallback_model` failover & 8 predefined flagship models |
+| **[dify-plugin-ainestra](https://github.com/AthrunChen/dify-plugin-ainestra)** | **Dify (LLM)** | **Live on [Official Dify Marketplace](https://marketplace.dify.ai/plugins/athrunchen/ainestra)** (`v1.2.0`, Apache-2.0): **20 frontier models** (Claude 5.6, GPT-6.3/6.2, Gemini 4/3.8, DeepSeek V4.1, GLM 5.3, Kimi K3, Qwen 3.8 Max, MiniMax M3), `route_slug` routing & failover |
 | **[dify-plugin-ainestra-multimodal](https://github.com/AthrunChen/dify-plugin-ainestra-multimodal)** | **Dify (Tools)** | Companion Multimodal Workflow Tool Pack (`v1.0.0`, Apache-2.0; [Marketplace PR #4518](https://github.com/langgenius/dify-plugins/pull/4518)): 6 tools for Video + cost quotes, 1K-8K Image, Suno Music, 3D Mesh & resumable polling |
 
 ---
