@@ -29,7 +29,8 @@
 | --- | :---: | --- |
 | **[comfyui-ainestra-nodes](https://github.com/AthrunChen/comfyui-ainestra-nodes)** | **ComfyUI** | 零额外依赖 5 款自定义节点（提示词扩写、生图 `IMAGE` 张量、视频成本预估、异步视频轮询、免 Key 公开目录）+ 3 套可拖入工作流 JSON |
 | **[n8n-nodes-ainestra](https://github.com/AthrunChen/n8n-nodes-ainestra)** | **n8n** | 社区节点与凭据定义 + 5 套免安装即用工作流 JSON 模板（多模型主备容错、批量文章配图、视频估价轮询、每日报价摘要、三模型评测） |
-| **[dify-plugin-ainestra](https://github.com/AthrunChen/dify-plugin-ainestra)** | **Dify** | **已合入 [Dify 官方插件市场](https://github.com/langgenius/dify-plugins/pull/4512)**（`v1.1.0`，Apache-2.0）：支持多分组 `route_slug/model` 路由、`Retry-After` 自动重试、`fallback_model` 容灾切换与 8 款预置旗舰模型 |
+| **[dify-plugin-ainestra](https://github.com/AthrunChen/dify-plugin-ainestra)** | **Dify (LLM)** | **已上架 [Dify 官方插件市场](https://marketplace.dify.ai/plugins/athrunchen/ainestra)**（`v1.1.0`，Apache-2.0）：支持多分组 `route_slug/model` 路由、`Retry-After` 自动重试、`fallback_model` 容灾切换与 8 款预置旗舰模型 |
+| **[dify-plugin-ainestra-multimodal](https://github.com/AthrunChen/dify-plugin-ainestra-multimodal)** | **Dify (多模态)** | 配套多模态工作流工具包（`v1.0.0`，Apache-2.0；[官方市场 PR #4518](https://github.com/langgenius/dify-plugins/pull/4518)）：内置视频+估价、1K-8K 生图、Suno 音乐、3D 网格与状态轮询 6 个节点 |
 
 ---
 
@@ -57,7 +58,7 @@
 
 | 仓库 | 解决的核心痛点 | 免安装一键运行 |
 | --- | --- | --- |
-| **[ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp)** | 零依赖 stdio MCP Server（`v1.2.0`，10 个 MCP `2025-03-26` 注解工具；已收录至 [Glama](https://glama.ai/mcp/servers/AthrunChen/ainestra-multimodal-mcp) 与 TensorBlock MCP Index），覆盖视频、音乐、3D、生图与公开比价 | `npx -y github:AthrunChen/ainestra-multimodal-mcp` |
+| **[ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp)** | 零依赖 stdio MCP Server（`v1.2.0`，10 个 MCP `2025-03-26` 注解工具；**[Glama 评分 A](https://glama.ai/mcp/servers/AthrunChen/ainestra-multimodal-mcp)** 且已收录 TensorBlock），覆盖视频、音乐、3D、生图与公开比价 | `npx -y github:AthrunChen/ainestra-multimodal-mcp` |
 | **[hyperframes-ai-assets](https://github.com/AthrunChen/hyperframes-ai-assets)** | 面向 HyperFrames 的声明式 AI 视觉素材生成、SHA-256 锁文件缓存与 Agent Skill | `npx -y github:AthrunChen/hyperframes-ai-assets --help` |
 | **[toonflow-media-bridge](https://github.com/AthrunChen/toonflow-media-bridge)** | 面向 AI 短剧的文本/生图/视频统一桥接与角色特征锁定幂等渲染 MCP | `npx -y github:AthrunChen/toonflow-media-bridge demo` |
 | **[storyboard-asset-kit](https://github.com/AthrunChen/storyboard-asset-kit)** | 适配 HyperFrames、OpenMotion 与 Toonflow 的 AI 视频分镜脚手架与提示词导出器 | `npx -y github:AthrunChen/storyboard-asset-kit --help` |

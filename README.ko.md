@@ -29,7 +29,8 @@
 | --- | :---: | --- |
 | **[comfyui-ainestra-nodes](https://github.com/AthrunChen/comfyui-ainestra-nodes)** | **ComfyUI** | 추가 패키지 설치 없는 커스텀 노드 5종(프롬프트 고도화, 이미지 `IMAGE` 텐서 생성, 비디오 견적, 비동기 비디오 생성, 공개 모델 카탈로그) + 즉시 실행 워크플로 JSON 3종 |
 | **[n8n-nodes-ainestra](https://github.com/AthrunChen/n8n-nodes-ainestra)** | **n8n** | 커뮤니티 노드 정의 + 바로 가져오기 가능한 n8n 워크플로 JSON 5종(자동 페일오버 채팅, 블로그 커버 배치 생성, 비디오 견적·폴링, 일간 가격 리포트, 3모델 병렬 평가) |
-| **[dify-plugin-ainestra](https://github.com/AthrunChen/dify-plugin-ainestra)** | **Dify** | **[Dify 공식 플러그인 마켓플레이스 병합 완료](https://github.com/langgenius/dify-plugins/pull/4512)** (`v1.1.0`, Apache-2.0): 멀티 그룹 `route_slug/model` 라우팅, `Retry-After` 재시도, `fallback_model` 페일오버 및 플래그십 8개 모델 지원 |
+| **[dify-plugin-ainestra](https://github.com/AthrunChen/dify-plugin-ainestra)** | **Dify (LLM)** | **[Dify 공식 마켓플레이스 출시 완료](https://marketplace.dify.ai/plugins/athrunchen/ainestra)** (`v1.1.0`, Apache-2.0): 멀티 그룹 `route_slug/model` 라우팅, `Retry-After` 재시도, `fallback_model` 페일오버 및 플래그십 8개 모델 지원 |
+| **[dify-plugin-ainestra-multimodal](https://github.com/AthrunChen/dify-plugin-ainestra-multimodal)** | **Dify (Tools)** | 멀티모달 워크플로 도구 팩(`v1.0.0`, Apache-2.0; [Marketplace PR #4518](https://github.com/langgenius/dify-plugins/pull/4518)): 비디오+비용견적·이미지·Suno 음악·3D·상태 폴링 6개 도구 |
 
 ---
 
@@ -57,7 +58,7 @@
 
 | 저장소 | 해결하는 문제 | 한 줄 실행 |
 | --- | --- | --- |
-| **[ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp)** | 비디오·음악·3D·이미지·공개 가격 조회 무의존성 stdio MCP 서버(`v1.2.0`, MCP `2025-03-26` 어노테이션 10개 도구; [Glama](https://glama.ai/mcp/servers/AthrunChen/ainestra-multimodal-mcp) & TensorBlock 등재 완료) | `npx -y github:AthrunChen/ainestra-multimodal-mcp` |
+| **[ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp)** | 비디오·음악·3D·이미지·공개 가격 조회 무의존성 stdio MCP 서버(`v1.2.0`, MCP `2025-03-26` 어노테이션 10개 도구; **[Glama A 등급](https://glama.ai/mcp/servers/AthrunChen/ainestra-multimodal-mcp)** & TensorBlock 등재 완료) | `npx -y github:AthrunChen/ainestra-multimodal-mcp` |
 | **[hyperframes-ai-assets](https://github.com/AthrunChen/hyperframes-ai-assets)** | HyperFrames용 선언적 AI 에셋 생성, SHA-256 락파일 캐시, MCP & Agent Skill | `npx -y github:AthrunChen/hyperframes-ai-assets --help` |
 | **[toonflow-media-bridge](https://github.com/AthrunChen/toonflow-media-bridge)** | AI 숏폼 드라마용 캐릭터 일관성 유지 및 멱등 렌더링 멀티모달 브리지 MCP | `npx -y github:AthrunChen/toonflow-media-bridge demo` |
 | **[storyboard-asset-kit](https://github.com/AthrunChen/storyboard-asset-kit)** | HyperFrames, OpenMotion, Toonflow용 AI 스토리보드 생성·검증 CLI | `npx -y github:AthrunChen/storyboard-asset-kit --help` |

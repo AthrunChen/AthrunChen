@@ -29,7 +29,8 @@
 | --- | :---: | --- |
 | **[comfyui-ainestra-nodes](https://github.com/AthrunChen/comfyui-ainestra-nodes)** | **ComfyUI** | 追加依存なしのカスタムノード 5 種（プロンプト強化、画像 `IMAGE` テンソル生成、動画コスト見積り、非同期動画生成、公開モデル一覧）＋即利用可能なワークフロー JSON 3 種 |
 | **[n8n-nodes-ainestra](https://github.com/AthrunChen/n8n-nodes-ainestra)** | **n8n** | コミュニティノード定義＋インポート即実行できるワークフロー JSON 5 種（自動フェイルオーバー、ブログカバー一括生成、動画見積り＆ポーリング、日次料金レポート、3モデル並列比較） |
-| **[dify-plugin-ainestra](https://github.com/AthrunChen/dify-plugin-ainestra)** | **Dify** | **[Dify 公式プラグインマーケットプレイスへマージ済](https://github.com/langgenius/dify-plugins/pull/4512)**（`v1.1.0`、Apache-2.0）：`route_slug/model` ルーティング、`Retry-After` リトライ、`fallback_model` 自動切替＋主要 8 モデル対応 |
+| **[dify-plugin-ainestra](https://github.com/AthrunChen/dify-plugin-ainestra)** | **Dify (LLM)** | **[Dify 公式マーケットプレイス公開中](https://marketplace.dify.ai/plugins/athrunchen/ainestra)**（`v1.1.0`、Apache-2.0）：`route_slug/model` ルーティング、`Retry-After` リトライ、`fallback_model` 自動切替＋主要 8 モデル対応 |
+| **[dify-plugin-ainestra-multimodal](https://github.com/AthrunChen/dify-plugin-ainestra-multimodal)** | **Dify (Tools)** | マルチモーダルワークフローツール集（`v1.0.0`、Apache-2.0；[Marketplace PR #4518](https://github.com/langgenius/dify-plugins/pull/4518)）：動画＋見積り・画像・Suno 音楽・3D・ポーリングの 6 ツール |
 
 ---
 
@@ -57,7 +58,7 @@
 
 | リポジトリ | 解決する課題 | ワンライナー実行 |
 | --- | --- | --- |
-| **[ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp)** | 動画・音楽・3D・画像・公開価格検索に対応したゼロ依存 stdio MCP（`v1.2.0`、MCP `2025-03-26` アノテーション付 10 ツール；[Glama](https://glama.ai/mcp/servers/AthrunChen/ainestra-multimodal-mcp) & TensorBlock 掲載済） | `npx -y github:AthrunChen/ainestra-multimodal-mcp` |
+| **[ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp)** | 動画・音楽・3D・画像・公開価格検索に対応したゼロ依存 stdio MCP（`v1.2.0`、MCP `2025-03-26` アノテーション付 10 ツール；**[Glama 評価 A](https://glama.ai/mcp/servers/AthrunChen/ainestra-multimodal-mcp)** & TensorBlock 掲載済） | `npx -y github:AthrunChen/ainestra-multimodal-mcp` |
 | **[hyperframes-ai-assets](https://github.com/AthrunChen/hyperframes-ai-assets)** | HyperFrames 向けの宣言的 AI 素材生成、SHA-256 キャッシュ、MCP & Agent Skill | `npx -y github:AthrunChen/hyperframes-ai-assets --help` |
 | **[toonflow-media-bridge](https://github.com/AthrunChen/toonflow-media-bridge)** | AI ショートドラマ向けキャラクター一貫性維持＆冪等レンダリング MCP ブリッジ | `npx -y github:AthrunChen/toonflow-media-bridge demo` |
 | **[storyboard-asset-kit](https://github.com/AthrunChen/storyboard-asset-kit)** | HyperFrames / OpenMotion / Toonflow 向け AI 絵コンテ生成・検証 CLI | `npx -y github:AthrunChen/storyboard-asset-kit --help` |
