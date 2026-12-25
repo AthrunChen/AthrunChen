@@ -12,6 +12,7 @@ All projects below are **MIT-licensed** and work without npm login via `npx -y g
 | --- | --- | --- |
 | **[ai-api-pricing-and-coding-agent-handbook](https://github.com/AthrunChen/ai-api-pricing-and-coding-agent-handbook)** ([Live Site](https://athrunchen.github.io/ai-api-pricing-and-coding-agent-handbook/)) | Live LLM Pricing & Coding Agent Troubleshooting | Daily-synced public token/cache pricing, interactive monthly cost calculator, EN+ZH guides for Claude Code, Codex, Cline, DeepChat & MCP |
 | **[multimodal-ai-workflow-playbook](https://github.com/AthrunChen/multimodal-ai-workflow-playbook)** ([Live Site](https://athrunchen.github.io/multimodal-ai-workflow-playbook/)) | Image · Async Video · Music · 3D Pipelines | Pre-flight `/v1/videos/estimate`, capped exponential backoff polling, platform aspect-ratio cheat sheet & ComfyUI/MCP integration |
+| **[mcp-and-agent-gateway-field-guide](https://github.com/AthrunChen/mcp-and-agent-gateway-field-guide)** ([Live Site](https://athrunchen.github.io/mcp-and-agent-gateway-field-guide/)) | MCP Token Budget & Multi-Agent Routing | CI guardrails for MCP tool-schema overhead, Python/TS failover recipes for LangGraph, Pydantic AI & Vercel AI SDK |
 
 ---
 
