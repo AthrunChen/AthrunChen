@@ -58,7 +58,7 @@
 
 | リポジトリ | 解決する課題 | ワンライナー実行 |
 | --- | --- | --- |
-| **[ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp)** | 動画・音楽・3D・画像・公開価格検索対応のゼロ依存 stdio MCP（`v1.3.0`、**[公式 MCP Registry 公開中](https://registry.modelcontextprotocol.io/v0.1/servers?search=AthrunChen)**、**[Glama 評価 A](https://glama.ai/mcp/servers/AthrunChen/ainestra-multimodal-mcp)**、`.mcpb` バンドル付） | `npx -y github:AthrunChen/ainestra-multimodal-mcp` |
+| **[ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp)** | 動画・音楽・3D・画像・公開価格検索対応のゼロ依存 stdio MCP（`v1.3.0`、**[公式 MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=AthrunChen)**、**[Glama 評価 A](https://glama.ai/mcp/servers/AthrunChen/ainestra-multimodal-mcp)**、マルチアーチ GHCR Docker & `.mcpb`） | `docker run --rm -i ghcr.io/athrunchen/ainestra-multimodal-mcp:latest` |
 | **[hyperframes-ai-assets](https://github.com/AthrunChen/hyperframes-ai-assets)** | HyperFrames 向けの宣言的 AI 素材生成、SHA-256 キャッシュ、MCP & Agent Skill | `npx -y github:AthrunChen/hyperframes-ai-assets --help` |
 | **[toonflow-media-bridge](https://github.com/AthrunChen/toonflow-media-bridge)** | AI ショートドラマ向けキャラクター一貫性維持＆冪等レンダリング MCP ブリッジ | `npx -y github:AthrunChen/toonflow-media-bridge demo` |
 | **[storyboard-asset-kit](https://github.com/AthrunChen/storyboard-asset-kit)** | HyperFrames / OpenMotion / Toonflow 向け AI 絵コンテ生成・検証 CLI | `npx -y github:AthrunChen/storyboard-asset-kit --help` |
@@ -67,8 +67,8 @@
 
 ## アップストリーム OSS への貢献
 
-- **マージ・公開済**：**[公式グローバル MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=AthrunChen)**（**5 種の稼働中 MCP サーバー**、SHA-256 検証済 `.mcpb` 拡張機能付）、**[Dify 公式プラグインマーケットプレイス](https://marketplace.dify.ai/plugins/athrunchen/ainestra)**、**[DeepChat](https://github.com/ThinkInAIXYZ/deepchat/pull/2793)**（ネイティブ組み込みプロバイダ）、**[TensorBlock Awesome MCP Servers](https://github.com/TensorBlock/awesome-mcp-servers/pull/12232)**、**[Glama MCP ディレクトリ（評価 A）](https://glama.ai/mcp/servers/AthrunChen/ainestra-multimodal-mcp)**。
-- **レビュー中 PR**：**Awesome MCP Servers**（`punkpeye` / `Awesome-MCP-ZH`）、**LangChain Docs**、**Promptfoo**、**ComfyUI-Manager**、**Awesome n8n Templates**、**models.dev**、**Cline**、**LiteLLM**、**LobeHub**、**Cherry Studio**、**Vercel AI SDK**、**Bifrost**、**LibreChat**、**Claude Code Router**、**9router**、**GoModel**。
+- **マージ・公開済（7 件の公式マージ＋5/5 マルチアーチ GHCR イメージ）**：**[公式グローバル MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=AthrunChen)**（**5 種の稼働中 MCP サーバー**、SHA-256 `.mcpb`、**5/5 Glama 収録**、**5/5 公開 `amd64 + arm64` GHCR コンテナ**）、**[Dify 公式プラグインマーケットプレイス](https://marketplace.dify.ai/plugins/athrunchen/ainestra)**、**[DeepChat](https://github.com/ThinkInAIXYZ/deepchat/pull/2793)**（ネイティブ組み込みプロバイダ）、**[TensorBlock MCP Index](https://github.com/TensorBlock/awesome-mcp-servers/pull/12232)**、**[Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/)**（`#1859`/`#1864`/`#1869`）、**[Awesome Agent Skills](https://sagargupta.online/awesome-skills/?q=HyperFrames%20AI%20Assets)**（`#137`）。
+- **レビュー中 PR**：**ToolSDK MCP Registry**（`#2480`/`#2489`）、**Dify マーケットプレイス**（`v1.2.0` `#4521` & マルチモーダル `#4518`）、**Awesome MCP Servers**（`punkpeye` / `Awesome-MCP-ZH`）、**LangChain Docs**、**Promptfoo**、**ComfyUI-Manager**、**Awesome n8n Templates**、**models.dev**、**Cline**、**LiteLLM**、**LobeHub**、**Cherry Studio**、**Vercel AI SDK**、**Bifrost**、**LibreChat**、**Claude Code Router**、**9router**、**GoModel**。
 
 - プラットフォーム & モデル一覧：[ainestracloud.com](https://ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja)
 - API ドキュメント：[docs.ainestracloud.com](https://docs.ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja)

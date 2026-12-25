@@ -58,7 +58,7 @@
 
 | 仓库 | 解决的核心痛点 | 免安装一键运行 |
 | --- | --- | --- |
-| **[ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp)** | 零依赖 stdio MCP Server（`v1.3.0`，10 个 MCP `2025-03-26` 注解工具；已上架 **[全球官方 MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=AthrunChen)**、**[Glama 评分 A](https://glama.ai/mcp/servers/AthrunChen/ainestra-multimodal-mcp)** & TensorBlock）与 `.mcpb` 扩展包 | `npx -y github:AthrunChen/ainestra-multimodal-mcp` |
+| **[ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp)** | 零依赖 stdio MCP Server（`v1.3.0`，10 个 MCP `2025-03-26` 注解工具；已上架 **[全球官方 MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=AthrunChen)**、**[Glama 评分 A](https://glama.ai/mcp/servers/AthrunChen/ainestra-multimodal-mcp)**、多架构 GHCR Docker 镜像与 `.mcpb`） | `docker run --rm -i ghcr.io/athrunchen/ainestra-multimodal-mcp:latest` |
 | **[hyperframes-ai-assets](https://github.com/AthrunChen/hyperframes-ai-assets)** | 面向 HyperFrames 的声明式 AI 视觉素材生成、SHA-256 锁文件缓存与 Agent Skill | `npx -y github:AthrunChen/hyperframes-ai-assets --help` |
 | **[toonflow-media-bridge](https://github.com/AthrunChen/toonflow-media-bridge)** | 面向 AI 短剧的文本/生图/视频统一桥接与角色特征锁定幂等渲染 MCP | `npx -y github:AthrunChen/toonflow-media-bridge demo` |
 | **[storyboard-asset-kit](https://github.com/AthrunChen/storyboard-asset-kit)** | 适配 HyperFrames、OpenMotion 与 Toonflow 的 AI 视频分镜脚手架与提示词导出器 | `npx -y github:AthrunChen/storyboard-asset-kit --help` |
@@ -67,8 +67,8 @@
 
 ## 上游开源生态贡献
 
-- **已合入上线**：**[全球官方 MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=AthrunChen)**（**5 个正式在架 MCP 服务**，均附 SHA-256 校验 `.mcpb` 扩展包）、**[Dify 官方插件市场](https://marketplace.dify.ai/plugins/athrunchen/ainestra)**（`athrunchen/ainestra`）、**[DeepChat](https://github.com/ThinkInAIXYZ/deepchat/pull/2793)**（原生内置供应商）、**[TensorBlock Awesome MCP Servers](https://github.com/TensorBlock/awesome-mcp-servers/pull/12232)** 与 **[Glama MCP 目录（A 级）](https://glama.ai/mcp/servers/AthrunChen/ainestra-multimodal-mcp)**。
-- **审核中上游 PR**：**Awesome MCP Servers**（`punkpeye` 与中文 `Awesome-MCP-ZH`）、**LangChain Docs**、**Promptfoo**、**ComfyUI-Manager**、**Awesome n8n Templates**、**models.dev**、**Cline**、**LiteLLM**、**LobeHub**、**Cherry Studio**、**Vercel AI SDK**、**Bifrost**、**LibreChat**、**Claude Code Router**、**9router** 与 **GoModel**。
+- **已合入上线（7 项官方合入 + 5/5 多架构 GHCR 镜像）**：**[全球官方 MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=AthrunChen)**（**5 个正式在架 MCP 服务**，全套 SHA-256 `.mcpb` 扩展包、**5/5 Glama 收录**及 **5/5 公开 `amd64 + arm64` GHCR 容器镜像**）、**[Dify 官方插件市场](https://marketplace.dify.ai/plugins/athrunchen/ainestra)**（`athrunchen/ainestra`）、**[DeepChat](https://github.com/ThinkInAIXYZ/deepchat/pull/2793)**（原生内置供应商）、**[TensorBlock MCP Index](https://github.com/TensorBlock/awesome-mcp-servers/pull/12232)**、**[Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/)**（`#1859`/`#1864`/`#1869` 三连合入）与 **[Awesome Agent Skills](https://sagargupta.online/awesome-skills/?q=HyperFrames%20AI%20Assets)**（`#137`）。
+- **审核中上游 PR**：**ToolSDK MCP Registry**（`#2480`/`#2489`）、**Dify 官方市场**（`v1.2.0` `#4521` 与多模态 `#4518`）、**Awesome MCP Servers**（`punkpeye` 与中文 `Awesome-MCP-ZH`）、**LangChain Docs**、**Promptfoo**、**ComfyUI-Manager**、**Awesome n8n Templates**、**models.dev**、**Cline**、**LiteLLM**、**LobeHub**、**Cherry Studio**、**Vercel AI SDK**、**Bifrost**、**LibreChat**、**Claude Code Router**、**9router** 与 **GoModel**。
 
 - 官网与公开模型列表：[ainestracloud.com/zh-hans/](https://ainestracloud.com/zh-hans/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-zh)
 - 中文开发文档：[docs.ainestracloud.com](https://docs.ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-zh)
