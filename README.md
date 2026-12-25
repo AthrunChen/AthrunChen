@@ -22,6 +22,7 @@ All projects below are **MIT-licensed** and work without npm login via `npx -y g
 | --- | :---: | --- |
 | **[comfyui-ainestra-nodes](https://github.com/AthrunChen/comfyui-ainestra-nodes)** | **ComfyUI** | 5 zero-extra-dependency custom nodes (Prompt Enhancer, Image `IMAGE` tensor, Video Estimate, Async Video Poll, Public Catalog) + 3 drag-and-drop workflows |
 | **[n8n-nodes-ainestra](https://github.com/AthrunChen/n8n-nodes-ainestra)** | **n8n** | Community node & credential definitions + 5 zero-install workflow JSON templates (Chat failover, batch covers, async video poll, daily pricing digest, 3-model arena) |
+| **[dify-plugin-ainestra](https://github.com/AthrunChen/dify-plugin-ainestra)** | **Dify** | Official-schema Dify Model Provider Plugin (Apache-2.0) with 8 predefined flagship models (Claude, GPT, DeepSeek, GLM, Kimi), SSE streaming & 30-second UI setup guide |
 
 ---
 
