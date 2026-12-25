@@ -1,0 +1,73 @@
+<p align="center">
+  <a href="./README.md">English</a> ·
+  <a href="./README.zh-CN.md">简体中文</a> ·
+  <strong>日本語</strong> ·
+  <a href="./README.ko.md">한국어</a>
+</p>
+
+# こんにちは、AthrunChen です 👋
+
+モダンなコーディングエージェント（**Claude Code**、**Codex CLI**、**Cline**、**Cursor**、**OpenCode**、**DeepChat**、**LibreChat**）およびマルチモーダル制作ワークフロー向けの**ゼロ依存オープンソース開発ツール、エコシステムプラグイン（ComfyUI / n8n / Dify / MCP）、最新 AI API ハンドブック**を開発しています。
+
+以下のすべてのプロジェクトは **MIT / Apache-2.0 ライセンス**で公開されており、npm ログイン不要で `npx -y github:AthrunChen/<repo>`、`git clone`、または `github.io` サイトからすぐに利用できます。OpenAI / Anthropic 互換ゲートウェイに対応し、[Ainestra Cloud](https://ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja)（[ドキュメント](https://docs.ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja) · [7日間ステータス](https://ainestracloud.com/status/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja)）向けに事前設定されています。
+
+---
+
+## フラッグシップ・ライブハンドブック（`github.io` ミラー）
+
+| リポジトリ & ライブサイト | テーマ | 主な内容 |
+| --- | --- | --- |
+| **[ai-api-pricing-and-coding-agent-handbook](https://github.com/AthrunChen/ai-api-pricing-and-coding-agent-handbook)**（[ライブサイト](https://athrunchen.github.io/ai-api-pricing-and-coding-agent-handbook/)） | AI API 料金比較 & Coding Agent トラブルシューティング | 公開トークン・キャッシュ単価の自動同期、月間コスト計算機、Claude Code / Codex / Cline / DeepChat / MCP 実践ガイド |
+| **[multimodal-ai-workflow-playbook](https://github.com/AthrunChen/multimodal-ai-workflow-playbook)**（[ライブサイト](https://athrunchen.github.io/multimodal-ai-workflow-playbook/)） | 画像・非同期動画・音楽・3D パイプライン | 動画の事前見積り（`/v1/videos/estimate`）、指数バックオフによる非同期ポーリング、アスペクト比早見表、ComfyUI / MCP 連携 |
+| **[mcp-and-agent-gateway-field-guide](https://github.com/AthrunChen/mcp-and-agent-gateway-field-guide)**（[ライブサイト](https://athrunchen.github.io/mcp-and-agent-gateway-field-guide/)） | MCP トークン予算 & マルチエージェント・ルーティング | MCP ツールスキーマの肥大化を防ぐ CI ガードレール、LangGraph / Pydantic AI / OpenAI Agents / Vercel AI SDK 向けフェイルオーバー構成 |
+
+---
+
+## エコシステム・プラグイン & テンプレート集
+
+| リポジトリ | エコシステム | 内容 |
+| --- | :---: | --- |
+| **[comfyui-ainestra-nodes](https://github.com/AthrunChen/comfyui-ainestra-nodes)** | **ComfyUI** | 追加依存なしのカスタムノード 5 種（プロンプト強化、画像 `IMAGE` テンソル生成、動画コスト見積り、非同期動画生成、公開モデル一覧）＋即利用可能なワークフロー JSON 3 種 |
+| **[n8n-nodes-ainestra](https://github.com/AthrunChen/n8n-nodes-ainestra)** | **n8n** | コミュニティノード定義＋インポート即実行できるワークフロー JSON 5 種（自動フェイルオーバー、ブログカバー一括生成、動画見積り＆ポーリング、日次料金レポート、3モデル並列比較） |
+| **[dify-plugin-ainestra](https://github.com/AthrunChen/dify-plugin-ainestra)** | **Dify** | 公式スキーマ準拠 Dify モデルプロバイダプラグイン（Apache-2.0）、主要 8 モデル（Claude / GPT / DeepSeek / GLM / Kimi）事前定義＋SSE ストリーミング対応 |
+
+---
+
+## 注目のゼロインストール CLI & MCP ツール（12 MIT リポジトリ）
+
+### Coding Agent 診断・コスト最適化
+
+| リポジトリ | 解決する課題 | ワンライナー実行 |
+| --- | --- | --- |
+| **[prompt-cache-radar](https://github.com/AthrunChen/prompt-cache-radar)** | Prompt Cache ミスを引き起こす 5 つの要因を特定するローカル診断プロキシ & MCP | `npx -y github:AthrunChen/prompt-cache-radar demo` |
+| **[mcp-tool-token-budget](https://github.com/AthrunChen/mcp-tool-token-budget)** | stdio MCP ツールのスキーマ・トークン消費量を監査し CI 予算を強制 | `npx -y github:AthrunChen/mcp-tool-token-budget demo` |
+| **[ai-model-price-bench](https://github.com/AthrunChen/ai-model-price-bench)** | マルチモデル公開価格比較、キャッシュコスト試算、ストリーミング TTFT 計測 | `npx -y github:AthrunChen/ai-model-price-bench pricing` |
+| **[coding-agent-env-setup](https://github.com/AthrunChen/coding-agent-env-setup)** | Claude Code / Codex / OpenCode / CCR / Cline / Gemini CLI 向け設定診断・自動生成 | `npx -y github:AthrunChen/coding-agent-env-setup doctor` |
+
+### LLM ゲートウェイ検証 & 評価
+
+| リポジトリ | 解決する課題 | ワンライナー実行 |
+| --- | --- | --- |
+| **[multi-agent-gateway-starter](https://github.com/AthrunChen/multi-agent-gateway-starter)** | OpenAI Agents / LangGraph / Pydantic AI / Vercel AI / Anthropic SDK 向け自動フェイルオーバー付きスターター | `npx -y github:AthrunChen/multi-agent-gateway-starter demo` |
+| **[llm-gateway-smoke](https://github.com/AthrunChen/llm-gateway-smoke)** | 7 系統 API 準拠チェック、SSE TTFT、フェイルオーバー検証と JUnit XML 出力 | `npx -y github:AthrunChen/llm-gateway-smoke demo` |
+| **[agent-eval-matrix](https://github.com/AthrunChen/agent-eval-matrix)** | 4 種の決定論的採点器を備えたマルチモデル比較評価ハーネス | `npx -y github:AthrunChen/agent-eval-matrix demo` |
+| **[ainestra-cli](https://github.com/AthrunChen/ainestra-cli)** | `.bak` 安全バックアップ付きのワンコマンド CLI 環境設定ツール | `npx -y github:AthrunChen/ainestra-cli --help` |
+
+### マルチモーダル・MCP・AI 動画ワークフロー
+
+| リポジトリ | 解決する課題 | ワンライナー実行 |
+| --- | --- | --- |
+| **[ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp)** | 動画・音楽・3D・画像を統合呼び出しできるゼロ依存 stdio MCP（TensorBlock MCP Index 掲載済） | `npx -y github:AthrunChen/ainestra-multimodal-mcp` |
+| **[hyperframes-ai-assets](https://github.com/AthrunChen/hyperframes-ai-assets)** | HyperFrames 向けの宣言的 AI 素材生成、SHA-256 キャッシュ、MCP & Agent Skill | `npx -y github:AthrunChen/hyperframes-ai-assets --help` |
+| **[toonflow-media-bridge](https://github.com/AthrunChen/toonflow-media-bridge)** | AI ショートドラマ向けキャラクター一貫性維持＆冪等レンダリング MCP ブリッジ | `npx -y github:AthrunChen/toonflow-media-bridge demo` |
+| **[storyboard-asset-kit](https://github.com/AthrunChen/storyboard-asset-kit)** | HyperFrames / OpenMotion / Toonflow 向け AI 絵コンテ生成・検証 CLI | `npx -y github:AthrunChen/storyboard-asset-kit --help` |
+
+---
+
+## アップストリーム OSS への貢献
+
+**TensorBlock Awesome MCP Servers**（マージ済）、**LangChain Docs**、**Promptfoo**、**ComfyUI-Manager**、**Awesome n8n Templates**、**models.dev**、**Cline**、**LiteLLM**、**LobeHub**、**Cherry Studio**、**DeepChat**、**Vercel AI SDK**、**Bifrost**、**LibreChat**、**Claude Code Router**、**9router**、**GoModel** などの主要 OSS へプロバイダ統合・公式ドキュメント・テンプレートを提供しています。
+
+- プラットフォーム & モデル一覧：[ainestracloud.com](https://ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja)
+- API ドキュメント：[docs.ainestracloud.com](https://docs.ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja)
+- ライブステータス：[ainestracloud.com/status](https://ainestracloud.com/status/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja)

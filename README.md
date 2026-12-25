@@ -1,8 +1,15 @@
+<p align="center">
+  <strong>English</strong> ·
+  <a href="./README.zh-CN.md">简体中文</a> ·
+  <a href="./README.ja.md">日本語</a> ·
+  <a href="./README.ko.md">한국어</a>
+</p>
+
 # Hi, I'm AthrunChen 👋
 
-Building **zero-dependency open-source developer tools, ecosystem plugins (ComfyUI / n8n / MCP), and live AI API playbooks** for modern coding agents (**Claude Code**, **Codex CLI**, **Cline**, **Cursor**, **OpenCode**, **DeepChat**, **LibreChat**) and multimodal creative workflows.
+Building **zero-dependency open-source developer tools, ecosystem plugins (ComfyUI / n8n / Dify / MCP), and live AI API playbooks** for modern coding agents (**Claude Code**, **Codex CLI**, **Cline**, **Cursor**, **OpenCode**, **DeepChat**, **LibreChat**) and multimodal creative workflows.
 
-All projects below are **MIT-licensed** and work without npm login via `npx -y github:AthrunChen/<repo>`, `git clone`, or live `github.io` mirrors — compatible with OpenAI/Anthropic-compatible gateways and preconfigured for [Ainestra Cloud](https://ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile) ([Docs](https://docs.ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile) · [Live 7-Day Status](https://ainestracloud.com/status/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile)).
+All projects below are **MIT / Apache-2.0 licensed** and work without npm login via `npx -y github:AthrunChen/<repo>`, `git clone`, or live `github.io` mirrors — compatible with OpenAI/Anthropic-compatible gateways and preconfigured for [Ainestra Cloud](https://ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-en) ([Docs](https://docs.ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-en) · [Live 7-Day Status](https://ainestracloud.com/status/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-en)).
 
 ---
 
@@ -59,8 +66,8 @@ All projects below are **MIT-licensed** and work without npm login via `npx -y g
 
 ## Upstream Ecosystem Contributions
 
-Contributing provider integrations, official docs, and custom-node listings across **LangChain Docs**, **Promptfoo**, **ComfyUI-Manager**, **TensorBlock Awesome MCP Servers** (merged!), **models.dev**, **Cline**, **LiteLLM**, **LobeHub**, **Cherry Studio**, **DeepChat**, **Vercel AI SDK**, **Bifrost**, **LibreChat**, **Claude Code Router**, **9router**, and **GoModel**.
+Contributing provider integrations, official docs, workflow templates, and custom-node listings across **TensorBlock Awesome MCP Servers** (merged!), **LangChain Docs**, **Promptfoo**, **ComfyUI-Manager**, **Awesome n8n Templates**, **models.dev**, **Cline**, **LiteLLM**, **LobeHub**, **Cherry Studio**, **DeepChat**, **Vercel AI SDK**, **Bifrost**, **LibreChat**, **Claude Code Router**, **9router**, and **GoModel**.
 
-- Platform & Models: [ainestracloud.com](https://ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile)
-- API Documentation: [docs.ainestracloud.com](https://docs.ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile)
-- Live 7-Day Status: [ainestracloud.com/status](https://ainestracloud.com/status/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile)
+- Platform & Models: [ainestracloud.com](https://ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-en)
+- API Documentation: [docs.ainestracloud.com](https://docs.ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-en)
+- Live 7-Day Status: [ainestracloud.com/status](https://ainestracloud.com/status/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-en)
