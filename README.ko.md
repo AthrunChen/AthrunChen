@@ -27,8 +27,8 @@
 
 | 저장소 | 에코시스템 | 포함 내용 |
 | --- | :---: | --- |
-| **[comfyui-ainestra-nodes](https://github.com/AthrunChen/comfyui-ainestra-nodes)** | **ComfyUI** | 추가 패키지 설치 없는 커스텀 노드 5종(프롬프트 고도화, 이미지 `IMAGE` 텐서 생성, 비디오 견적, 비동기 비디오 생성, 공개 모델 카탈로그) + 즉시 실행 워크플로 JSON 3종 |
-| **[n8n-nodes-ainestra](https://github.com/AthrunChen/n8n-nodes-ainestra)** | **n8n** | 커뮤니티 노드 정의 + 바로 가져오기 가능한 n8n 워크플로 JSON 5종(자동 페일오버 채팅, 블로그 커버 배치 생성, 비디오 견적·폴링, 일간 가격 리포트, 3모델 병렬 평가) |
+| **[comfyui-ainestra-nodes](https://github.com/AthrunChen/comfyui-ainestra-nodes)** | **ComfyUI** | `v1.1.1`(HTTPS 보안 강화): 추가 패키지 없는 커스텀 노드 7종(LLM 429 페일오버·이미지·비디오·음악·3D·카탈로그) + 워크플로 JSON 5종 |
+| **[n8n-nodes-ainestra](https://github.com/AthrunChen/n8n-nodes-ainestra)** | **n8n** | `v1.1.0`: 10개 노드 기능(429/5xx 페일오버·이미지·비디오·음악·3D) + 원클릭 가져오기 워크플로 JSON 7종 |
 | **[dify-plugin-ainestra](https://github.com/AthrunChen/dify-plugin-ainestra)** | **Dify (LLM)** | **[Dify 공식 마켓플레이스 출시 완료](https://marketplace.dify.ai/plugins/athrunchen/ainestra)** (`v1.2.0`, Apache-2.0): **최신 프론티어 20개 모델**(Claude 5.6, GPT-6.3/6.2, Gemini 4/3.8, DeepSeek V4.1, GLM 5.3, Kimi K3, Qwen 3.8 Max, MiniMax M3) 및 페일오버 지원 |
 | **[dify-plugin-ainestra-multimodal](https://github.com/AthrunChen/dify-plugin-ainestra-multimodal)** | **Dify (Tools)** | 멀티모달 워크플로 도구 팩(`v1.0.0`, Apache-2.0; [Marketplace PR #4518](https://github.com/langgenius/dify-plugins/pull/4518)): 비디오+비용견적·이미지·Suno 음악·3D·상태 폴링 6개 도구 |
 
@@ -58,7 +58,7 @@
 
 | 저장소 | 해결하는 문제 | 한 줄 실행 |
 | --- | --- | --- |
-| **[ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp)** | 비디오·음악·3D·이미지·공개 가격 조회 무의존성 stdio MCP(`v1.3.0`, **[공식 MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=AthrunChen)**, **[Glama A 등급](https://glama.ai/mcp/servers/AthrunChen/ainestra-multimodal-mcp)**, 멀티아키텍처 GHCR Docker & `.mcpb`) | `docker run --rm -i ghcr.io/athrunchen/ainestra-multimodal-mcp:latest` |
+| **[ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp)** | 비디오·음악·3D·이미지·공개 가격 조회 무의존성 stdio MCP(`v1.4.0` SSRF 강화, **[공식 MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=AthrunChen)**, **[Glama A 등급](https://glama.ai/mcp/servers/AthrunChen/ainestra-multimodal-mcp)**, ToolSDK, 멀티아키텍처 GHCR Docker & `.mcpb`) | `docker run --rm -i ghcr.io/athrunchen/ainestra-multimodal-mcp:latest` |
 | **[hyperframes-ai-assets](https://github.com/AthrunChen/hyperframes-ai-assets)** | HyperFrames용 선언적 AI 에셋 생성, SHA-256 락파일 캐시, MCP & Agent Skill | `npx -y github:AthrunChen/hyperframes-ai-assets --help` |
 | **[toonflow-media-bridge](https://github.com/AthrunChen/toonflow-media-bridge)** | AI 숏폼 드라마용 캐릭터 일관성 유지 및 멱등 렌더링 멀티모달 브리지 MCP | `npx -y github:AthrunChen/toonflow-media-bridge demo` |
 | **[storyboard-asset-kit](https://github.com/AthrunChen/storyboard-asset-kit)** | HyperFrames, OpenMotion, Toonflow용 AI 스토리보드 생성·검증 CLI | `npx -y github:AthrunChen/storyboard-asset-kit --help` |
@@ -67,9 +67,9 @@
 
 ## 업스트림 오픈소스 생태계 기여
 
-- **병합 및 공개 완료(공식 병합 7건 + 5/5 멀티아키텍처 GHCR 이미지)**: **[공식 글로벌 MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=AthrunChen)** (**활성 MCP 서버 5종**, SHA-256 `.mcpb`, **5/5 Glama 등재**, **5/5 공개 `amd64 + arm64` GHCR Docker 이미지**), **[Dify 공식 플러그인 마켓플레이스](https://marketplace.dify.ai/plugins/athrunchen/ainestra)**, **[DeepChat](https://github.com/ThinkInAIXYZ/deepchat/pull/2793)** (네이티브 기본 프로바이더), **[TensorBlock MCP Index](https://github.com/TensorBlock/awesome-mcp-servers/pull/12232)**, **[Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/)**(`#1859`/`#1864`/`#1869`), **[Awesome Agent Skills](https://sagargupta.online/awesome-skills/?q=HyperFrames%20AI%20Assets)**(`#137`).
-- **진행 중 PR**: **ToolSDK MCP Registry**(`#2480`/`#2489`), **Dify 마켓플레이스**(`v1.2.0` `#4521` & 멀티모달 `#4518`), **Awesome MCP Servers**(`punkpeye` / `Awesome-MCP-ZH`), **LangChain Docs**, **Promptfoo**, **ComfyUI-Manager**, **Awesome n8n Templates**, **models.dev**, **Cline**, **LiteLLM**, **LobeHub**, **Cherry Studio**, **Vercel AI SDK**, **Bifrost**, **LibreChat**, **Claude Code Router**, **9router**, **GoModel**.
+- **병합 및 공개 완료(공식 병합 16건 + 5/5 공식 MCP & 멀티아키텍처 GHCR)**: **[Claw Code (194K★)](https://github.com/ultraworkers/claw-code/pull/4120)**, **[Fabric (45K★)](https://github.com/danielmiessler/Fabric/pull/2497)**, **[ModelScope FunClip (6.7K★)](https://github.com/modelscope/FunClip/pull/281)**, **[DeepChat (6.5K★)](https://github.com/ThinkInAIXYZ/deepchat/pull/2793)**, **[Dify 공식 마켓플레이스](https://marketplace.dify.ai/plugins/athrunchen/ainestra)**, **[ToolSDK MCP Registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry/pull/2480)**(`#2480`/`#2489`), **[공식 글로벌 MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=AthrunChen)**(활성 서버 5종 + 5/5 Glama + 5/5 GHCR), TensorBlock(4건), Awesome MCP/Skills(5건).
+- **진행 중 PR (30건)**: **Cherry Studio (`54.8K★`, APPROVED)**, **OpenConnector (`6.5K★`, Pullfrog APPROVED)**, **MoneyPrinterTurbo (`150.9K★`)**, **RAGFlow (`95.9K★`)**, **career-ops (`90.8K★`)**, **LangBot (`27.1K★`)**, **MaxKB (`23.8K★`)**, **OpenCodex (`19.2K★`, `#10303`)**, **PaperBanana**, **models.dev**, **Cline**, **LiteLLM**, **LobeHub**, **LangChain Docs**, **Promptfoo**, **ComfyUI-Manager**, **Dify (`#4521`/`#4518`)**, **Vercel AI SDK**, **Bifrost**, **LibreChat**, **Claude Code Router**, **9router**, **GoModel**.
 
-- 플랫폼 & 모델 목록: [ainestracloud.com](https://ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ko)
+- 플랫폼 & 모델 목록: [ainestracloud.com](https://ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ko) · [Privacy Policy](https://ainestracloud.com/privacy/) · [Terms of Service](https://ainestracloud.com/terms/)
 - API 문서: [docs.ainestracloud.com](https://docs.ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ko)
 - 7일 실시간 상태: [ainestracloud.com/status](https://ainestracloud.com/status/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ko)

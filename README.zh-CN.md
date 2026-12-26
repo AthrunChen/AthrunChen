@@ -17,9 +17,9 @@
 
 | 旗舰仓库与在线镜像 | 核心专题 | 主要亮点 |
 | --- | --- | --- |
-| **[ai-api-pricing-and-coding-agent-handbook](https://github.com/AthrunChen/ai-api-pricing-and-coding-agent-handbook)**（[中文在线站](https://athrunchen.github.io/ai-api-pricing-and-coding-agent-handbook/zh/)） | AI API 实时定价与 Coding Agent 排障省钱 | 定时同步公开 Token/缓存报价、内置交互式月度成本计算器、覆盖 Claude Code / Codex / Cline / DeepChat / MCP 高频排障 |
-| **[multimodal-ai-workflow-playbook](https://github.com/AthrunChen/multimodal-ai-workflow-playbook)**（[中文在线站](https://athrunchen.github.io/multimodal-ai-workflow-playbook/zh/)） | 多模态生图 · 异步视频 · 音乐 · 3D 流水线 | 视频先估价再异步指数退避轮询防重扣、主流平台画幅速查表及 ComfyUI / MCP 实战集成 |
-| **[mcp-and-agent-gateway-field-guide](https://github.com/AthrunChen/mcp-and-agent-gateway-field-guide)**（[中文在线站](https://athrunchen.github.io/mcp-and-agent-gateway-field-guide/zh/)） | MCP Token 预算与多 Agent 容错路由 | MCP Schema 上下文膨胀 CI 预算红线，LangGraph / Pydantic AI / OpenAI Agents / Vercel AI SDK Python & TS 容错模板 |
+| **[ai-api-pricing-and-coding-agent-handbook](https://github.com/AthrunChen/ai-api-pricing-and-coding-agent-handbook)**（[实测基准站](https://athrunchen.github.io/ai-api-pricing-and-coding-agent-handbook/benchmarks/)） | AI API 实时定价与协议/缓存实测基准 | 10 路协议探活实测、0%–90% 缓存命中成本曲线、Schema.org JSON 数据集与中英文 Coding Agent 排障 |
+| **[multimodal-ai-workflow-playbook](https://github.com/AthrunChen/multimodal-ai-workflow-playbook)**（[实测基准站](https://athrunchen.github.io/multimodal-ai-workflow-playbook/benchmarks/)） | 多模态生图 · 异步视频 · 音乐 · 3D 流水线 | 7 路多模态探活实测、视频先估价再轮询防重扣、10 集短剧成本曲线及 ComfyUI/n8n/MCP 实战 |
+| **[mcp-and-agent-gateway-field-guide](https://github.com/AthrunChen/mcp-and-agent-gateway-field-guide)**（[实测基准站](https://athrunchen.github.io/mcp-and-agent-gateway-field-guide/benchmarks/)） | MCP 发现栈实测与多 Agent 容错路由 | 8 路 MCP/A2A/llms.txt 实时探活、40 轮工具 Schema 缓存曲线与 LangGraph/Pydantic AI/Vercel AI 模板 |
 
 ---
 
@@ -27,8 +27,8 @@
 
 | 开源仓库 | 适配生态 | 核心内容 |
 | --- | :---: | --- |
-| **[comfyui-ainestra-nodes](https://github.com/AthrunChen/comfyui-ainestra-nodes)** | **ComfyUI** | 零额外依赖 5 款自定义节点（提示词扩写、生图 `IMAGE` 张量、视频成本预估、异步视频轮询、免 Key 公开目录）+ 3 套可拖入工作流 JSON |
-| **[n8n-nodes-ainestra](https://github.com/AthrunChen/n8n-nodes-ainestra)** | **n8n** | 社区节点与凭据定义 + 5 套免安装即用工作流 JSON 模板（多模型主备容错、批量文章配图、视频估价轮询、每日报价摘要、三模型评测） |
+| **[comfyui-ainestra-nodes](https://github.com/AthrunChen/comfyui-ainestra-nodes)** | **ComfyUI** | `v1.1.1`（HTTPS 安全加固）：零额外依赖 7 款自定义节点（LLM 容错、生图、视频估价/轮询、音乐、3D、目录）+ 5 套一键工作流 |
+| **[n8n-nodes-ainestra](https://github.com/AthrunChen/n8n-nodes-ainestra)** | **n8n** | `v1.1.0`：10 项节点能力（429/5xx 容错、生图/视频/音乐/3D 与 `X-Max-Cost` 上限）+ 7 套一键导入工作流 JSON 模板 |
 | **[dify-plugin-ainestra](https://github.com/AthrunChen/dify-plugin-ainestra)** | **Dify (LLM)** | **已上架 [Dify 官方插件市场](https://marketplace.dify.ai/plugins/athrunchen/ainestra)**（`v1.2.0`，Apache-2.0）：预置 **20 款前沿热门模型**（Claude 5.6、GPT-6.3/6.2、Gemini 4/3.8、DeepSeek V4.1、GLM 5.3、Kimi K3、Qwen 3.8 Max、MiniMax M3）与多分组路由/容灾 |
 | **[dify-plugin-ainestra-multimodal](https://github.com/AthrunChen/dify-plugin-ainestra-multimodal)** | **Dify (多模态)** | 配套多模态工作流工具包（`v1.0.0`，Apache-2.0；[官方市场 PR #4518](https://github.com/langgenius/dify-plugins/pull/4518)）：内置视频+估价、1K-8K 生图、Suno 音乐、3D 网格与状态轮询 6 个节点 |
 
@@ -58,7 +58,7 @@
 
 | 仓库 | 解决的核心痛点 | 免安装一键运行 |
 | --- | --- | --- |
-| **[ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp)** | 零依赖 stdio MCP Server（`v1.3.0`，10 个 MCP `2025-03-26` 注解工具；已上架 **[全球官方 MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=AthrunChen)**、**[Glama 评分 A](https://glama.ai/mcp/servers/AthrunChen/ainestra-multimodal-mcp)**、多架构 GHCR Docker 镜像与 `.mcpb`） | `docker run --rm -i ghcr.io/athrunchen/ainestra-multimodal-mcp:latest` |
+| **[ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp)** | 零依赖 stdio MCP Server（`v1.4.0` SSRF 安全加固，10 个 MCP `2025-03-26` 注解工具；已上架 **[全球官方 MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=AthrunChen)**、**[Glama 评分 A](https://glama.ai/mcp/servers/AthrunChen/ainestra-multimodal-mcp)**、ToolSDK、多架构 GHCR Docker 镜像与 `.mcpb`） | `docker run --rm -i ghcr.io/athrunchen/ainestra-multimodal-mcp:latest` |
 | **[hyperframes-ai-assets](https://github.com/AthrunChen/hyperframes-ai-assets)** | 面向 HyperFrames 的声明式 AI 视觉素材生成、SHA-256 锁文件缓存与 Agent Skill | `npx -y github:AthrunChen/hyperframes-ai-assets --help` |
 | **[toonflow-media-bridge](https://github.com/AthrunChen/toonflow-media-bridge)** | 面向 AI 短剧的文本/生图/视频统一桥接与角色特征锁定幂等渲染 MCP | `npx -y github:AthrunChen/toonflow-media-bridge demo` |
 | **[storyboard-asset-kit](https://github.com/AthrunChen/storyboard-asset-kit)** | 适配 HyperFrames、OpenMotion 与 Toonflow 的 AI 视频分镜脚手架与提示词导出器 | `npx -y github:AthrunChen/storyboard-asset-kit --help` |
@@ -67,9 +67,9 @@
 
 ## 上游开源生态贡献
 
-- **已合入上线（7 项官方合入 + 5/5 多架构 GHCR 镜像）**：**[全球官方 MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=AthrunChen)**（**5 个正式在架 MCP 服务**，全套 SHA-256 `.mcpb` 扩展包、**5/5 Glama 收录**及 **5/5 公开 `amd64 + arm64` GHCR 容器镜像**）、**[Dify 官方插件市场](https://marketplace.dify.ai/plugins/athrunchen/ainestra)**（`athrunchen/ainestra`）、**[DeepChat](https://github.com/ThinkInAIXYZ/deepchat/pull/2793)**（原生内置供应商）、**[TensorBlock MCP Index](https://github.com/TensorBlock/awesome-mcp-servers/pull/12232)**、**[Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/)**（`#1859`/`#1864`/`#1869` 三连合入）与 **[Awesome Agent Skills](https://sagargupta.online/awesome-skills/?q=HyperFrames%20AI%20Assets)**（`#137`）。
-- **审核中上游 PR**：**ToolSDK MCP Registry**（`#2480`/`#2489`）、**Dify 官方市场**（`v1.2.0` `#4521` 与多模态 `#4518`）、**Awesome MCP Servers**（`punkpeye` 与中文 `Awesome-MCP-ZH`）、**LangChain Docs**、**Promptfoo**、**ComfyUI-Manager**、**Awesome n8n Templates**、**models.dev**、**Cline**、**LiteLLM**、**LobeHub**、**Cherry Studio**、**Vercel AI SDK**、**Bifrost**、**LibreChat**、**Claude Code Router**、**9router** 与 **GoModel**。
+- **已合入上线（16 项官方上游合入 + 5/5 全球官方 MCP 与多架构 GHCR 镜像）**：**[Claw Code（194K★）](https://github.com/ultraworkers/claw-code/pull/4120)**（`#4120`）、**[Fabric（45K★）](https://github.com/danielmiessler/Fabric/pull/2497)**（`#2497` 原生供应商）、**[阿里魔搭 FunClip（6.7K★）](https://github.com/modelscope/FunClip/pull/281)**（`#281` 原生预设）、**[DeepChat（6.5K★）](https://github.com/ThinkInAIXYZ/deepchat/pull/2793)**（`#2793` 原生供应商）、**[Dify 官方插件市场](https://marketplace.dify.ai/plugins/athrunchen/ainestra)**（`#4512`）、**[ToolSDK MCP Registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry/pull/2480)**（`#2480`/`#2489`）、**[全球官方 MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=AthrunChen)**（**5 项在架** + 5/5 Glama + 5/5 多架构 GHCR 镜像）、**TensorBlock**（4 项合入）、**Awesome MCP Servers**（4 项合入）与 **Awesome Agent Skills**（`#137`）。
+- **审核中上游 PR（30 项高权重目标）**：**Cherry Studio（`54.8K★`，维护者已 APPROVED）**、**OpenConnector（`6.5K★`，Pullfrog 已 APPROVED）**、**MoneyPrinterTurbo（`150.9K★`）**、**RAGFlow（`95.9K★`）**、**career-ops（`90.8K★`）**、**LangBot（`27.1K★`）**、**MaxKB（`23.8K★`）**、**OpenCodex（`19.2K★`，`#10303`）**、**PaperBanana（`8.2K★`）**、**models.dev**、**Cline**、**LiteLLM**、**LobeHub**、**LangChain Docs**、**Promptfoo**、**ComfyUI-Manager**、**Dify 官方市场**（`#4521`/`#4518`）、**Vercel AI SDK**、**Bifrost**、**LibreChat**、**Claude Code Router**、**9router** 与 **GoModel**。
 
-- 官网与公开模型列表：[ainestracloud.com/zh-hans/](https://ainestracloud.com/zh-hans/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-zh)
+- 官网与公开模型列表：[ainestracloud.com/zh-hans/](https://ainestracloud.com/zh-hans/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-zh) · [隐私政策](https://ainestracloud.com/zh-hans/privacy/) · [服务条款](https://ainestracloud.com/zh-hans/terms/)
 - 中文开发文档：[docs.ainestracloud.com](https://docs.ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-zh)
 - 7 日实时状态监控：[ainestracloud.com/zh-hans/status/](https://ainestracloud.com/zh-hans/status/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-zh)

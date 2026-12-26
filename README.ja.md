@@ -27,8 +27,8 @@
 
 | リポジトリ | エコシステム | 内容 |
 | --- | :---: | --- |
-| **[comfyui-ainestra-nodes](https://github.com/AthrunChen/comfyui-ainestra-nodes)** | **ComfyUI** | 追加依存なしのカスタムノード 5 種（プロンプト強化、画像 `IMAGE` テンソル生成、動画コスト見積り、非同期動画生成、公開モデル一覧）＋即利用可能なワークフロー JSON 3 種 |
-| **[n8n-nodes-ainestra](https://github.com/AthrunChen/n8n-nodes-ainestra)** | **n8n** | コミュニティノード定義＋インポート即実行できるワークフロー JSON 5 種（自動フェイルオーバー、ブログカバー一括生成、動画見積り＆ポーリング、日次料金レポート、3モデル並列比較） |
+| **[comfyui-ainestra-nodes](https://github.com/AthrunChen/comfyui-ainestra-nodes)** | **ComfyUI** | `v1.1.1`（HTTPS 強化）：追加依存なしのカスタムノード 7 種（LLM 429 フェイルオーバー・画像・動画・音楽・3D・カタログ）＋ワークフロー JSON 5 種 |
+| **[n8n-nodes-ainestra](https://github.com/AthrunChen/n8n-nodes-ainestra)** | **n8n** | `v1.1.0`：10 操作（429/5xx フェイルオーバー・画像・動画・音楽・3D）＋即実行ワークフロー JSON 7 種 |
 | **[dify-plugin-ainestra](https://github.com/AthrunChen/dify-plugin-ainestra)** | **Dify (LLM)** | **[Dify 公式マーケットプレイス公開中](https://marketplace.dify.ai/plugins/athrunchen/ainestra)**（`v1.2.0`、Apache-2.0）：**最先端 20 モデル**（Claude 5.6 / GPT-6.3・6.2 / Gemini 4・3.8 / DeepSeek V4.1 / GLM 5.3 / Kimi K3 / Qwen 3.8 Max / MiniMax M3）＋フェイルオーバー対応 |
 | **[dify-plugin-ainestra-multimodal](https://github.com/AthrunChen/dify-plugin-ainestra-multimodal)** | **Dify (Tools)** | マルチモーダルワークフローツール集（`v1.0.0`、Apache-2.0；[Marketplace PR #4518](https://github.com/langgenius/dify-plugins/pull/4518)）：動画＋見積り・画像・Suno 音楽・3D・ポーリングの 6 ツール |
 
@@ -58,7 +58,7 @@
 
 | リポジトリ | 解決する課題 | ワンライナー実行 |
 | --- | --- | --- |
-| **[ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp)** | 動画・音楽・3D・画像・公開価格検索対応のゼロ依存 stdio MCP（`v1.3.0`、**[公式 MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=AthrunChen)**、**[Glama 評価 A](https://glama.ai/mcp/servers/AthrunChen/ainestra-multimodal-mcp)**、マルチアーチ GHCR Docker & `.mcpb`） | `docker run --rm -i ghcr.io/athrunchen/ainestra-multimodal-mcp:latest` |
+| **[ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp)** | 動画・音楽・3D・画像・公開価格検索対応のゼロ依存 stdio MCP（`v1.4.0` SSRF 強化、**[公式 MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=AthrunChen)**、**[Glama 評価 A](https://glama.ai/mcp/servers/AthrunChen/ainestra-multimodal-mcp)**、ToolSDK、マルチアーチ GHCR Docker & `.mcpb`） | `docker run --rm -i ghcr.io/athrunchen/ainestra-multimodal-mcp:latest` |
 | **[hyperframes-ai-assets](https://github.com/AthrunChen/hyperframes-ai-assets)** | HyperFrames 向けの宣言的 AI 素材生成、SHA-256 キャッシュ、MCP & Agent Skill | `npx -y github:AthrunChen/hyperframes-ai-assets --help` |
 | **[toonflow-media-bridge](https://github.com/AthrunChen/toonflow-media-bridge)** | AI ショートドラマ向けキャラクター一貫性維持＆冪等レンダリング MCP ブリッジ | `npx -y github:AthrunChen/toonflow-media-bridge demo` |
 | **[storyboard-asset-kit](https://github.com/AthrunChen/storyboard-asset-kit)** | HyperFrames / OpenMotion / Toonflow 向け AI 絵コンテ生成・検証 CLI | `npx -y github:AthrunChen/storyboard-asset-kit --help` |
@@ -67,9 +67,9 @@
 
 ## アップストリーム OSS への貢献
 
-- **マージ・公開済（7 件の公式マージ＋5/5 マルチアーチ GHCR イメージ）**：**[公式グローバル MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=AthrunChen)**（**5 種の稼働中 MCP サーバー**、SHA-256 `.mcpb`、**5/5 Glama 収録**、**5/5 公開 `amd64 + arm64` GHCR コンテナ**）、**[Dify 公式プラグインマーケットプレイス](https://marketplace.dify.ai/plugins/athrunchen/ainestra)**、**[DeepChat](https://github.com/ThinkInAIXYZ/deepchat/pull/2793)**（ネイティブ組み込みプロバイダ）、**[TensorBlock MCP Index](https://github.com/TensorBlock/awesome-mcp-servers/pull/12232)**、**[Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/)**（`#1859`/`#1864`/`#1869`）、**[Awesome Agent Skills](https://sagargupta.online/awesome-skills/?q=HyperFrames%20AI%20Assets)**（`#137`）。
-- **レビュー中 PR**：**ToolSDK MCP Registry**（`#2480`/`#2489`）、**Dify マーケットプレイス**（`v1.2.0` `#4521` & マルチモーダル `#4518`）、**Awesome MCP Servers**（`punkpeye` / `Awesome-MCP-ZH`）、**LangChain Docs**、**Promptfoo**、**ComfyUI-Manager**、**Awesome n8n Templates**、**models.dev**、**Cline**、**LiteLLM**、**LobeHub**、**Cherry Studio**、**Vercel AI SDK**、**Bifrost**、**LibreChat**、**Claude Code Router**、**9router**、**GoModel**。
+- **マージ・公開済（16 件の公式マージ＋5/5 公式 MCP & マルチアーチ GHCR）**：**[Claw Code (194K★)](https://github.com/ultraworkers/claw-code/pull/4120)**、**[Fabric (45K★)](https://github.com/danielmiessler/Fabric/pull/2497)**、**[ModelScope FunClip (6.7K★)](https://github.com/modelscope/FunClip/pull/281)**、**[DeepChat (6.5K★)](https://github.com/ThinkInAIXYZ/deepchat/pull/2793)**、**[Dify 公式マーケットプレイス](https://marketplace.dify.ai/plugins/athrunchen/ainestra)**、**[ToolSDK MCP Registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry/pull/2480)**（`#2480`/`#2489`）、**[公式グローバル MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=AthrunChen)**（5 サーバー稼働中＋5/5 Glama＋5/5 GHCR）、TensorBlock（4 件）、Awesome MCP/Skills（5 件）。
+- **レビュー中 PR（30 件）**：**Cherry Studio (`54.8K★`, APPROVED)**、**OpenConnector (`6.5K★`, Pullfrog APPROVED)**、**MoneyPrinterTurbo (`150.9K★`)**、**RAGFlow (`95.9K★`)**、**career-ops (`90.8K★`)**、**LangBot (`27.1K★`)**、**MaxKB (`23.8K★`)**、**OpenCodex (`19.2K★`, `#10303`)**、**PaperBanana**、**models.dev**、**Cline**、**LiteLLM**、**LobeHub**、**LangChain Docs**、**Promptfoo**、**ComfyUI-Manager**、**Dify (`#4521`/`#4518`)**、**Vercel AI SDK**、**Bifrost**、**LibreChat**、**Claude Code Router**、**9router**、**GoModel**。
 
-- プラットフォーム & モデル一覧：[ainestracloud.com](https://ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja)
+- プラットフォーム & モデル一覧：[ainestracloud.com](https://ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja) · [Privacy Policy](https://ainestracloud.com/privacy/) · [Terms of Service](https://ainestracloud.com/terms/)
 - API ドキュメント：[docs.ainestracloud.com](https://docs.ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja)
 - ライブステータス：[ainestracloud.com/status](https://ainestracloud.com/status/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja)
