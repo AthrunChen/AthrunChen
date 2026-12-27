@@ -9,7 +9,7 @@
 
 モダンなコーディングエージェント（**Claude Code**、**Codex CLI**、**Cline**、**Cursor**、**OpenCode**、**DeepChat**、**LibreChat**）およびマルチモーダル制作ワークフロー向けの**ゼロ依存オープンソース開発ツール、エコシステムプラグイン（ComfyUI / n8n / Dify / MCP）、最新 AI API ハンドブック**を開発しています。
 
-以下のすべてのプロジェクトは **MIT / Apache-2.0 ライセンス**で公開されており、npm ログイン不要で `npx -y github:AthrunChen/<repo>`、`git clone`、または `github.io` サイトからすぐに利用できます。OpenAI / Anthropic 互換ゲートウェイに対応し、[Ainestra Cloud](https://ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja)（[ドキュメント](https://docs.ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja) · [7日間ステータス](https://ainestracloud.com/status/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja)）向けに事前設定されています。
+以下のすべてのプロジェクトは **MIT / Apache-2.0 ライセンス**で公開されており、npm ログイン不要で `npx -y github:AthrunChen/<repo>`、`git clone`、または `github.io` サイトからすぐに利用できます。OpenAI / Anthropic 互換ゲートウェイに対応し、[Ainestra Cloud](https://ainestracloud.com/ja/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja)（[ドキュメント](https://docs.ainestracloud.com/en/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja) · [7日間ステータス](https://ainestracloud.com/ja/status/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja)）向けに事前設定されています。
 
 ---
 
@@ -27,7 +27,7 @@
 
 | リポジトリ | エコシステム | 内容 |
 | --- | :---: | --- |
-| **[comfyui-ainestra-nodes](https://github.com/AthrunChen/comfyui-ainestra-nodes)** | **ComfyUI** | `v1.1.1`（HTTPS 強化）：追加依存なしのカスタムノード 7 種（LLM 429 フェイルオーバー・画像・動画・音楽・3D・カタログ）＋ワークフロー JSON 5 種 |
+| **[comfyui-ainestra-nodes](https://github.com/AthrunChen/comfyui-ainestra-nodes)** | **ComfyUI** | **[公式 ComfyUI-Manager 掲載済](https://github.com/Comfy-Org/ComfyUI-Manager/pull/3804)**（`v1.1.1`、HTTPS 強化）：追加依存なしのカスタムノード 7 種（LLM 429 フェイルオーバー・画像・動画・音楽・3D・カタログ）＋ワークフロー JSON 5 種 |
 | **[n8n-nodes-ainestra](https://github.com/AthrunChen/n8n-nodes-ainestra)** | **n8n** | `v1.1.0`：10 操作（429/5xx フェイルオーバー・画像・動画・音楽・3D）＋即実行ワークフロー JSON 7 種 |
 | **[dify-plugin-ainestra](https://github.com/AthrunChen/dify-plugin-ainestra)** | **Dify (LLM)** | **[Dify 公式マーケットプレイス公開中](https://marketplace.dify.ai/plugins/athrunchen/ainestra)**（`v1.2.0`、Apache-2.0）：**最先端 20 モデル**（Claude 5.6 / GPT-6.3・6.2 / Gemini 4・3.8 / DeepSeek V4.1 / GLM 5.3 / Kimi K3 / Qwen 3.8 Max / MiniMax M3）＋フェイルオーバー対応 |
 | **[dify-plugin-ainestra-multimodal](https://github.com/AthrunChen/dify-plugin-ainestra-multimodal)** | **Dify (Tools)** | マルチモーダルワークフローツール集（`v1.0.0`、Apache-2.0；[Marketplace PR #4518](https://github.com/langgenius/dify-plugins/pull/4518)）：動画＋見積り・画像・Suno 音楽・3D・ポーリングの 6 ツール |
@@ -67,9 +67,9 @@
 
 ## アップストリーム OSS への貢献
 
-- **マージ・公開済（16 件の公式マージ＋5/5 公式 MCP & マルチアーチ GHCR）**：**[Claw Code (194K★)](https://github.com/ultraworkers/claw-code/pull/4120)**、**[Fabric (45K★)](https://github.com/danielmiessler/Fabric/pull/2497)**、**[ModelScope FunClip (6.7K★)](https://github.com/modelscope/FunClip/pull/281)**、**[DeepChat (6.5K★)](https://github.com/ThinkInAIXYZ/deepchat/pull/2793)**、**[Dify 公式マーケットプレイス](https://marketplace.dify.ai/plugins/athrunchen/ainestra)**、**[ToolSDK MCP Registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry/pull/2480)**（`#2480`/`#2489`）、**[公式グローバル MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=AthrunChen)**（5 サーバー稼働中＋5/5 Glama＋5/5 GHCR）、TensorBlock（4 件）、Awesome MCP/Skills（5 件）。
-- **レビュー中 PR（30 件）**：**Cherry Studio (`54.8K★`, APPROVED)**、**OpenConnector (`6.5K★`, Pullfrog APPROVED)**、**MoneyPrinterTurbo (`150.9K★`)**、**RAGFlow (`95.9K★`)**、**career-ops (`90.8K★`)**、**LangBot (`27.1K★`)**、**MaxKB (`23.8K★`)**、**OpenCodex (`19.2K★`, `#10303`)**、**PaperBanana**、**models.dev**、**Cline**、**LiteLLM**、**LobeHub**、**LangChain Docs**、**Promptfoo**、**ComfyUI-Manager**、**Dify (`#4521`/`#4518`)**、**Vercel AI SDK**、**Bifrost**、**LibreChat**、**Claude Code Router**、**9router**、**GoModel**。
+- **マージ・公開済（19 件の公式マージ / 12 外部リポジトリ・累計 430K+★＋5/5 公式 MCP & マルチアーチ GHCR）**：**[Claw Code (194K★)](https://github.com/ultraworkers/claw-code/pull/4120)**、**[MoneyPrinterTurbo (150.9K★)](https://github.com/harry0703/MoneyPrinterTurbo/pull/2003)**、**[Fabric (45K★)](https://github.com/danielmiessler/Fabric/pull/2497)**、**[公式 ComfyUI-Manager (17.2K★)](https://github.com/Comfy-Org/ComfyUI-Manager/pull/3804)**、**[ModelScope FunClip (6.7K★)](https://github.com/modelscope/FunClip/pull/281)**、**[DeepChat (6.5K★)](https://github.com/ThinkInAIXYZ/deepchat/pull/2793)**、**[OpenConnector (6.5K★)](https://github.com/oomol-lab/open-connector/pull/1227)**、**[Dify 公式マーケットプレイス](https://marketplace.dify.ai/plugins/athrunchen/ainestra)**、**[ToolSDK MCP Registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry/pull/2480)**（`#2480`/`#2489`）、**[公式グローバル MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=AthrunChen)**（5 サーバー稼働中＋5/5 Glama＋5/5 GHCR）、TensorBlock（4 件）、Awesome MCP/Skills（5 件）。
+- **レビュー中 PR（28 件）**：**Cherry Studio (`54.8K★`, APPROVED)**、**OmniRoute (`96.7K★`, `#24254`)**、**RAGFlow (`95.9K★`)**、**career-ops (`90.8K★`)**、**LangBot (`27.1K★`)**、**MaxKB (`23.8K★`)**、**OpenCodex (`19.2K★`, `#10303` `review-ready`)**、**PaperBanana**、**models.dev**、**Cline**、**LiteLLM**、**LobeHub**、**LangChain Docs**、**Promptfoo**、**Dify (`#4521`/`#4518`)**、**Vercel AI SDK**、**Bifrost**、**LibreChat**、**Claude Code Router**、**9router**、**GoModel**。
 
-- プラットフォーム & モデル一覧：[ainestracloud.com](https://ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja) · [Privacy Policy](https://ainestracloud.com/privacy/) · [Terms of Service](https://ainestracloud.com/terms/)
-- API ドキュメント：[docs.ainestracloud.com](https://docs.ainestracloud.com/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja)
-- ライブステータス：[ainestracloud.com/status](https://ainestracloud.com/status/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja)
+- プラットフォーム & モデル一覧：[ainestracloud.com/ja/](https://ainestracloud.com/ja/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja) · [Privacy Policy](https://ainestracloud.com/privacy/) · [Terms of Service](https://ainestracloud.com/terms/)
+- API ドキュメント：[docs.ainestracloud.com/en/](https://docs.ainestracloud.com/en/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja)
+- ライブステータス：[ainestracloud.com/ja/status/](https://ainestracloud.com/ja/status/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja)
