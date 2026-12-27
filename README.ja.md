@@ -7,7 +7,7 @@
 
 # こんにちは、AthrunChen です 👋
 
-モダンなコーディングエージェント（**Claude Code**、**Codex CLI**、**Cline**、**Cursor**、**OpenCode**、**DeepChat**、**LibreChat**）およびマルチモーダル制作ワークフロー向けの**ゼロ依存オープンソース開発ツール、エコシステムプラグイン（ComfyUI / n8n / Dify / MCP）、最新 AI API ハンドブック**を開発しています。
+モダンなコーディングエージェント（**Claude Code**、**Codex CLI**、**Cline**、**Cursor**、**OpenCode**、**DeepChat**、**LibreChat**）およびマルチモーダル制作ワークフロー向けの**ゼロ依存オープンソース開発ツール、エコシステムプラグイン（ComfyUI / n8n / Dify / Hermes Agent / SillyTavern / MCP）、最新 AI API ハンドブック**を開発しています。
 
 以下のすべてのプロジェクトは **MIT / Apache-2.0 ライセンス**で公開されており、npm ログイン不要で `npx -y github:AthrunChen/<repo>`、`git clone`、または `github.io` サイトからすぐに利用できます。OpenAI / Anthropic 互換ゲートウェイに対応し、[Ainestra Cloud](https://ainestracloud.com/ja/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja)（[ドキュメント](https://docs.ainestracloud.com/en/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja) · [7日間ステータス](https://ainestracloud.com/ja/status/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja)）向けに事前設定されています。
 
@@ -17,9 +17,9 @@
 
 | リポジトリ & ライブサイト | テーマ | 主な内容 |
 | --- | --- | --- |
-| **[ai-api-pricing-and-coding-agent-handbook](https://github.com/AthrunChen/ai-api-pricing-and-coding-agent-handbook)**（[ライブサイト](https://athrunchen.github.io/ai-api-pricing-and-coding-agent-handbook/)） | AI API 料金比較 & Coding Agent トラブルシューティング | 公開トークン・キャッシュ単価の自動同期、月間コスト計算機、Claude Code / Codex / Cline / DeepChat / MCP 実践ガイド |
-| **[multimodal-ai-workflow-playbook](https://github.com/AthrunChen/multimodal-ai-workflow-playbook)**（[ライブサイト](https://athrunchen.github.io/multimodal-ai-workflow-playbook/)） | 画像・非同期動画・音楽・3D パイプライン | 動画の事前見積り（`/v1/videos/estimate`）、指数バックオフによる非同期ポーリング、アスペクト比早見表、ComfyUI / MCP 連携 |
-| **[mcp-and-agent-gateway-field-guide](https://github.com/AthrunChen/mcp-and-agent-gateway-field-guide)**（[ライブサイト](https://athrunchen.github.io/mcp-and-agent-gateway-field-guide/)） | MCP トークン予算 & マルチエージェント・ルーティング | MCP ツールスキーマの肥大化を防ぐ CI ガードレール、LangGraph / Pydantic AI / OpenAI Agents / Vercel AI SDK 向けフェイルオーバー構成 |
+| **[ai-api-pricing-and-coding-agent-handbook](https://github.com/AthrunChen/ai-api-pricing-and-coding-agent-handbook)**（[ベンチマーク](https://athrunchen.github.io/ai-api-pricing-and-coding-agent-handbook/benchmarks/)） | AI API 料金比較 & Coding Agent トラブルシューティング | 公開トークン・キャッシュ単価の自動同期、月間コスト計算機、Claude Code / Codex / Cline / DeepChat / MCP 実践ガイド |
+| **[multimodal-ai-workflow-playbook](https://github.com/AthrunChen/multimodal-ai-workflow-playbook)**（[ベンチマーク](https://athrunchen.github.io/multimodal-ai-workflow-playbook/benchmarks/)） | 画像・非同期動画・音楽・3D パイプライン | 動画の事前見積り（`/v1/videos/estimate`）、指数バックオフによる非同期ポーリング、アスペクト比早見表、ComfyUI / MCP 連携 |
+| **[mcp-and-agent-gateway-field-guide](https://github.com/AthrunChen/mcp-and-agent-gateway-field-guide)**（[ベンチマーク](https://athrunchen.github.io/mcp-and-agent-gateway-field-guide/benchmarks/)） | MCP トークン予算 & マルチエージェント・ルーティング | MCP ツールスキーマの肥大化を防ぐ CI ガードレール、LangGraph / Pydantic AI / OpenAI Agents / Vercel AI SDK 向けフェイルオーバー構成 |
 
 ---
 
@@ -31,6 +31,8 @@
 | **[n8n-nodes-ainestra](https://github.com/AthrunChen/n8n-nodes-ainestra)** | **n8n** | `v1.1.0`：10 操作（429/5xx フェイルオーバー・画像・動画・音楽・3D）＋即実行ワークフロー JSON 7 種 |
 | **[dify-plugin-ainestra](https://github.com/AthrunChen/dify-plugin-ainestra)** | **Dify (LLM)** | **[Dify 公式マーケットプレイス公開中](https://marketplace.dify.ai/plugins/athrunchen/ainestra)**（`v1.2.0`、Apache-2.0）：**最先端 20 モデル**（Claude 5.6 / GPT-6.3・6.2 / Gemini 4・3.8 / DeepSeek V4.1 / GLM 5.3 / Kimi K3 / Qwen 3.8 Max / MiniMax M3）＋フェイルオーバー対応 |
 | **[dify-plugin-ainestra-multimodal](https://github.com/AthrunChen/dify-plugin-ainestra-multimodal)** | **Dify (Tools)** | マルチモーダルワークフローツール集（`v1.0.0`、Apache-2.0；[Marketplace PR #4518](https://github.com/langgenius/dify-plugins/pull/4518)）：動画＋見積り・画像・Suno 音楽・3D・ポーリングの 6 ツール |
+| **[hermes-provider-ainestra](https://github.com/AthrunChen/hermes-provider-ainestra)** | **Hermes Agent** | 公式 `hermes_sdk` プロバイダプラグイン（`v1.0.1`、MIT；`276.6K★` [NousResearch/hermes-agent#177076](https://github.com/NousResearch/hermes-agent/pull/177076) メンテナ **`VERIFIED + LGTM`**）：ルートスラグ安全な `/v1/models` フィルタリング対応 |
+| **[sillytavern-ainestra-cloud](https://github.com/AthrunChen/sillytavern-ainestra-cloud)** | **SillyTavern `1.20+`** | 公式 Custom Provider API v1 拡張（`v1.0.0`、MIT、URL ワンクリック導入）：単一・複数グループ（`<route_slug>/<model>`）対応＋スコープ限定モデル名正規化ガード、コア外キー保存ゼロ |
 
 ---
 
@@ -67,8 +69,8 @@
 
 ## アップストリーム OSS への貢献
 
-- **マージ・公開済（19 件の公式マージ / 12 外部リポジトリ・累計 430K+★＋5/5 公式 MCP & マルチアーチ GHCR）**：**[Claw Code (194K★)](https://github.com/ultraworkers/claw-code/pull/4120)**、**[MoneyPrinterTurbo (150.9K★)](https://github.com/harry0703/MoneyPrinterTurbo/pull/2003)**、**[Fabric (45K★)](https://github.com/danielmiessler/Fabric/pull/2497)**、**[公式 ComfyUI-Manager (17.2K★)](https://github.com/Comfy-Org/ComfyUI-Manager/pull/3804)**、**[ModelScope FunClip (6.7K★)](https://github.com/modelscope/FunClip/pull/281)**、**[DeepChat (6.5K★)](https://github.com/ThinkInAIXYZ/deepchat/pull/2793)**、**[OpenConnector (6.5K★)](https://github.com/oomol-lab/open-connector/pull/1227)**、**[Dify 公式マーケットプレイス](https://marketplace.dify.ai/plugins/athrunchen/ainestra)**、**[ToolSDK MCP Registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry/pull/2480)**（`#2480`/`#2489`）、**[公式グローバル MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=AthrunChen)**（5 サーバー稼働中＋5/5 Glama＋5/5 GHCR）、TensorBlock（4 件）、Awesome MCP/Skills（5 件）。
-- **レビュー中 PR（28 件）**：**Cherry Studio (`54.8K★`, APPROVED)**、**OmniRoute (`96.7K★`, `#24254`)**、**RAGFlow (`95.9K★`)**、**career-ops (`90.8K★`)**、**LangBot (`27.1K★`)**、**MaxKB (`23.8K★`)**、**OpenCodex (`19.2K★`, `#10303` `review-ready`)**、**PaperBanana**、**models.dev**、**Cline**、**LiteLLM**、**LobeHub**、**LangChain Docs**、**Promptfoo**、**Dify (`#4521`/`#4518`)**、**Vercel AI SDK**、**Bifrost**、**LibreChat**、**Claude Code Router**、**9router**、**GoModel**。
+- **マージ・公開済（20 件の公式マージ / 13 外部リポジトリ・累計 502.5K★＋5/5 公式 MCP & マルチアーチ GHCR）**：**[Claw Code (194K★)](https://github.com/ultraworkers/claw-code/pull/4120)**、**[MoneyPrinterTurbo (150.9K★)](https://github.com/harry0703/MoneyPrinterTurbo/pull/2003)**、**[Chinese Independent Developer (63.0K★)](https://github.com/1c7/chinese-independent-developer/pull/2729)**、**[Fabric (45K★)](https://github.com/danielmiessler/Fabric/pull/2497)**、**[公式 ComfyUI-Manager (17.2K★)](https://github.com/Comfy-Org/ComfyUI-Manager/pull/3804)**、**[ModelScope FunClip (6.7K★)](https://github.com/modelscope/FunClip/pull/281)**、**[DeepChat (6.5K★)](https://github.com/ThinkInAIXYZ/deepchat/pull/2793)**、**[OpenConnector (6.5K★)](https://github.com/oomol-lab/open-connector/pull/1227)**、**[Dify 公式マーケットプレイス](https://marketplace.dify.ai/plugins/athrunchen/ainestra)**、**[ToolSDK MCP Registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry/pull/2480)**（`#2480`/`#2489`）、**[公式グローバル MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=AthrunChen)**（5 サーバー稼働中＋5/5 Glama＋5/5 GHCR）、TensorBlock（4 件）、Awesome MCP/Skills（5 件）。
+- **レビュー中 PR（41 件）**：**[Hermes Agent (`276.6K★`, `#177076` `VERIFIED + LGTM`)](https://github.com/NousResearch/hermes-agent/pull/177076)**、**Cherry Studio (`54.9K★`, `APPROVED`)**、**OmniRoute (`97.0K★`, `#24254`)**、**RAGFlow (`95.9K★`)**、**gpt4free (`67.3K★`, `#3702`)**、**LiteLLM (`66.2K★`, `#61363`)**、**ai-agent-book (`62.3K★`)**、**LangBot (`27.1K★`)**、**autoclip (`25.3K★`)**、**MaxKB (`23.8K★`)**、**pyVideoTrans (`20.2K★`)**、**OpenCodex (`19.2K★`, `#10303`)**、**[Pipecat (`18.2K★`, `#7728`)](https://github.com/pipecat-ai/pipecat/pull/7728)**、**[CAMEL (`18.2K★`, `#4685`)](https://github.com/camel-ai/camel/pull/4685)**、**[avante.nvim (`18.2K★`, `#3511`)](https://github.com/avante-corp/avante.nvim/pull/3511)**、**DeepCode (`17.0K★`)**、**models.dev**、**Cline**、**LobeHub**、**LangChain Docs**、**Promptfoo**、**Dify (`#4521`/`#4518`)**、**Vercel AI SDK**、**Bifrost**、**LibreChat**、**Claude Code Router**、**9router**。
 
 - プラットフォーム & モデル一覧：[ainestracloud.com/ja/](https://ainestracloud.com/ja/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja) · [Privacy Policy](https://ainestracloud.com/privacy/) · [Terms of Service](https://ainestracloud.com/terms/)
 - API ドキュメント：[docs.ainestracloud.com/en/](https://docs.ainestracloud.com/en/?utm_source=github&utm_medium=profile&utm_campaign=athrunchen-profile-ja)
